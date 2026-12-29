@@ -14,6 +14,17 @@ A complete, executable, tested end-to-end data engineering solution built for th
 > [!IMPORTANT]
 > **Synthetic Data & Deployment Transparency:** All datasets are 100% synthetic (deterministic seed `20260808`). No real patient information or credentials exist anywhere in this repository. Because Azure CLI (`az`) / subscription access is not available in this local environment, **zero Azure cloud resources are claimed as deployed** — see [Deployed vs. Simulated Matrix](reports/architecture_documentation.md#1-deployed-vs-locally-simulated-components). This is a training hackathon project, **not** a production healthcare compliance certification.
 
+## Required Submission Links
+
+| Deliverable | GitHub Link |
+|---|---|
+| **Project Folder (Repo Root)** | https://github.com/sasi3344/CareBridge_Azure_Lakehouse |
+| **Project Report** | https://github.com/sasi3344/CareBridge_Azure_Lakehouse/blob/main/reports/execution_report.md |
+| **Architecture Diagram (Mermaid + PNG)** | https://github.com/sasi3344/CareBridge_Azure_Lakehouse/blob/main/docs/ARCHITECTURE_DIAGRAM.md |
+| **Architecture Diagram (PNG Image)** | https://github.com/sasi3344/CareBridge_Azure_Lakehouse/blob/main/docs/architecture_diagram.png |
+| **Output & Evidence Gallery** | https://github.com/sasi3344/CareBridge_Azure_Lakehouse/blob/main/docs/OUTPUT_GALLERY.md |
+| **Testing Report (18/18 PASSED)** | https://github.com/sasi3344/CareBridge_Azure_Lakehouse/blob/main/reports/TESTING_REPORT.md |
+
 ## Key Results at a Glance
 - **Master Pipeline (`BATCH-MAIN-20261229044941`):** `SUCCEEDED`
 - **Scale Processed:** `16,842` appointments, `11,345` visits, `6,302` bills, `5,868` payments, `3,568` patients, `12` clinics, `166` CDC events (`44,103` Bronze rows total)

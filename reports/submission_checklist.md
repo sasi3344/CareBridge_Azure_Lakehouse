@@ -17,3 +17,12 @@
 | Single-command master runner (`python scripts/run_all.py`) | [x] DONE | `scripts/run_all.py`, `orchestration/master_pipeline.py` |
 | Automated pytest suite passing (positive + negative + e2e) | [x] DONE | `tests/*.py`, `reports/evidence/pytest_results.txt` (18/18 passed) |
 | Deployed vs simulated Azure components clearly distinguished | [x] DONE | `reports/architecture_documentation.md`, `README.md` |
+
+## Individual Contribution Report
+
+| Team Member Name | Role | Modules / Tasks Owned | Verification Evidence |
+|---|---|---|---|
+| **Inja Lakshmi Sasidhar Reddy** | Data Engineer (Ingestion & PySpark/Delta) | `ingestion/`, `pyspark/` (Bronze/Silver/Gold, standardization, dedup, Delta MERGE, benchmark) | `data_profiling_report.md`, `ingestion_results.json`, `incremental_load_demo.json`, `bronze_tables_summary.json`, `gold_tables_summary.json`, `spark_optimization_benchmark.json` |
+| **Yekkaluri Anirudh** | Data Quality & Governance Lead | `quality/quality_checks.py`, `quality/quality_scorecard.py`, `quality/publication_gate.py`, `pyspark/data_validation.py`, `security/data_masking.py`, `security/*.md`, `tests/` | `data_quality_scorecard.csv`, `dq_publication_gate.json`, `schema_enforcement_demo.json`, `security_demonstration.json`, `pytest_results.txt` |
+| **A.javeed Basha** | SQL Serving & Analytics Lead | `sql/*.sql`, `sql/serving_loader.py`, `security/permissions.sql`, `dashboard/` | `sql_query_outputs.md`, `sql_query_summary.json`, `Q1_daily_appointments.csv` – `Q7_scd2_historical_lookup.csv` |
+| **Tejaswanth** | CDC, Reliability & Ops Lead | `cdc/`, `quality/reconciliation.py`, `orchestration/`, `monitoring/`, `failure_tests/`, `extensions/` | `cdc_scd2_results.json`, `billing_correction_results.json`, `reconciliation_results.json`, `failure_drills_results.json`, `extensions_results.json`, `freshness_report.json`, `logs/alerts.jsonl` |

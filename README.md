@@ -2,11 +2,14 @@
 
 A complete, executable, tested end-to-end data engineering solution built for the **Day 08 Azure Data Engineering Hackathon**.
 
-## Team Members
-- Inja Lakshmi Sasidhar Reddy
-- Yekkaluri Anirudh
-- A.javeed Basha
-- Tejaswanth
+## Individual Contribution Report
+
+| Team Member Name | Role | Modules / Tasks Owned | Verification Evidence |
+|---|---|---|---|
+| **Inja Lakshmi Sasidhar Reddy** | Data Engineer (Ingestion & PySpark/Delta) | `ingestion/generate_data.py`, `ingestion/metadata_loader.py`, `ingestion/incremental_ingestion.py`, `ingestion/watermark_manager.py`, `pyspark/bronze_processing.py`, `pyspark/silver_transformations.py`, `pyspark/gold_transformations.py`, `pyspark/standardization.py`, `pyspark/deduplication.py`, `pyspark/delta_merge.py`, `pyspark/performance_optimization.py` | `data_profiling_report.md`, `ingestion_results.json`, `incremental_load_demo.json`, `bronze_tables_summary.json`, `gold_tables_summary.json`, `spark_optimization_benchmark.json` |
+| **Yekkaluri Anirudh** | Data Quality & Governance Lead | `quality/quality_checks.py`, `quality/quality_scorecard.py`, `quality/publication_gate.py`, `pyspark/data_validation.py`, `security/data_masking.py`, `security/access_control_design.md`, `security/key_vault_design.md`, `tests/` | `data_quality_scorecard.csv`, `dq_publication_gate.json`, `schema_enforcement_demo.json`, `security_demonstration.json`, `pytest_results.txt` |
+| **A.javeed Basha** | SQL Serving & Analytics Lead | `sql/create_database.sql`, `sql/create_tables.sql`, `sql/reporting_views.sql`, `sql/security_views.sql`, `sql/business_queries.sql`, `sql/historical_queries.sql`, `sql/serving_loader.py`, `security/permissions.sql`, `dashboard/` | `sql_query_outputs.md`, `sql_query_summary.json`, `Q1_daily_appointments.csv` – `Q7_scd2_historical_lookup.csv` |
+| **Tejaswanth** | CDC, Reliability & Ops Lead | `cdc/cdc_processor.py`, `cdc/scd_type2.py`, `cdc/delete_handler.py`, `cdc/billing_correction.py`, `quality/reconciliation.py`, `orchestration/`, `monitoring/`, `failure_tests/`, `extensions/` | `cdc_scd2_results.json`, `billing_correction_results.json`, `reconciliation_results.json`, `failure_drills_results.json`, `extensions_results.json`, `freshness_report.json`, `logs/alerts.jsonl` |
 
 > [!IMPORTANT]
 > **Synthetic Data & Deployment Transparency:** All datasets are 100% synthetic (deterministic seed `20260808`). No real patient information or credentials exist anywhere in this repository. Because Azure CLI (`az`) / subscription access is not available in this local environment, **zero Azure cloud resources are claimed as deployed** — see [Deployed vs. Simulated Matrix](reports/architecture_documentation.md#1-deployed-vs-locally-simulated-components). This is a training hackathon project, **not** a production healthcare compliance certification.

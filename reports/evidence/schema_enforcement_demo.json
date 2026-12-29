@@ -1,0 +1,9 @@
+{
+  "batch_id": "BATCH-MAIN-20261229044941",
+  "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\silver\\_schema_demo",
+  "schema_enforcement_blocked": true,
+  "schema_enforcement_error": "Cannot cast schema, number of fields does not match: 4 vs 3",
+  "controlled_evolution_succeeded": true,
+  "evolved_version": 1,
+  "evolved_row_count": 2
+}

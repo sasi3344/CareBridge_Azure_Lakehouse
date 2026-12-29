@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-29T04:50:39.838960+00:00",
+  "sla_hours": 24.0,
+  "tables_checked": 8,
+  "stale_tables": 0,
+  "tables": [
+    {
+      "table_name": "gold_billing_reconciliation",
+      "last_modified_utc": "2026-12-29T04:50:38.907000+00:00",
+      "age_hours": 0.0,
+      "sla_hours": 24.0,
+      "is_stale": false
+    },
+    {
+      "table_name": "gold_clinic_performance",
+      "last_modified_utc": "2026-12-29T04:50:38.756000+00:00",
+      "age_hours": 0.0,
+      "sla_hours": 24.0,
+      "is_stale": false
+    },
+    {
+      "table_name": "gold_clinic_scorecard",
+      "last_modified_utc": "2026-12-29T04:50:39.024000+00:00",
+      "age_hours": 0.0,
+      "sla_hours": 24.0,
+      "is_stale": false
+    },
+    {
+      "table_name": "gold_daily_appointments",
+      "last_modified_utc": "2026-12-29T04:50:38.709000+00:00",
+      "age_hours": 0.0,
+      "sla_hours": 24.0,
+      "is_stale": false
+    },
+    {
+      "table_name": "gold_dim_clinics_scd2",
+      "last_modified_utc": "2026-12-29T04:50:33.001000+00:00",
+      "age_hours": 0.002,
+      "sla_hours": 24.0,
+      "is_stale": false
+    },
+    {
+      "table_name": "gold_dim_patients_scd2",
+      "last_modified_utc": "2026-12-29T04:50:32.931000+00:00",
+      "age_hours": 0.002,
+      "sla_hours": 24.0,
+      "is_stale": false
+    },
+    {
+      "table_name": "gold_monthly_revenue",
+      "last_modified_utc": "2026-12-29T04:50:38.804000+00:00",
+      "age_hours": 0.0,
+      "sla_hours": 24.0,
+      "is_stale": false
+    },
+    {
+      "table_name": "gold_patient_visit_frequency",
+      "last_modified_utc": "2026-12-29T04:50:38.972000+00:00",
+      "age_hours": 0.0,
+      "sla_hours": 24.0,
+      "is_stale": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{"recorded_at": "2026-12-29T04:49:44.977831Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "synthetic_data_generation", "status": "SUCCEEDED", "duration_s": 2.98}
+{"recorded_at": "2026-12-29T04:49:46.608190Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "metadata_driven_ingestion", "status": "SUCCEEDED", "duration_s": 1.599}
+{"recorded_at": "2026-12-29T04:49:47.196583Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "incremental_watermark_check", "status": "SUCCEEDED", "duration_s": 0.556}
+{"recorded_at": "2026-12-29T04:49:48.743391Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "bronze_processing", "status": "SUCCEEDED", "duration_s": 1.517}
+{"recorded_at": "2026-12-29T04:50:31.930470Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "silver_transformations", "status": "SUCCEEDED", "duration_s": 43.131}
+{"recorded_at": "2026-12-29T04:50:32.122478Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "schema_enforcement_demo", "status": "SUCCEEDED", "duration_s": 0.156}
+{"recorded_at": "2026-12-29T04:50:33.110088Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "cdc_and_scd2_processing", "status": "SUCCEEDED", "duration_s": 0.943}
+{"recorded_at": "2026-12-29T04:50:33.587570Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "billing_corrections", "status": "SUCCEEDED", "duration_s": 0.439}
+{"recorded_at": "2026-12-29T04:50:34.024889Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "quality_and_reconciliation", "status": "SUCCEEDED", "duration_s": 0.398}
+{"recorded_at": "2026-12-29T04:50:39.103043Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "gold_publication", "status": "SUCCEEDED", "duration_s": 5.038}
+{"recorded_at": "2026-12-29T04:50:39.658959Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "sql_serving_load", "status": "SUCCEEDED", "duration_s": 0.488}
+{"recorded_at": "2026-12-29T04:50:39.791533Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "sql_business_queries", "status": "SUCCEEDED", "duration_s": 0.099}
+{"recorded_at": "2026-12-29T04:50:39.825193Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "security_validation", "status": "SUCCEEDED", "duration_s": 0.005}
+{"recorded_at": "2026-12-29T04:50:39.909084Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "freshness_monitoring", "status": "SUCCEEDED", "duration_s": 0.057}
+{"recorded_at": "2026-12-29T04:50:46.107029Z", "batch_id": "BATCH-MAIN-20261229044941", "stage": "spark_optimization_benchmark", "status": "SUCCEEDED", "duration_s": 6.165}

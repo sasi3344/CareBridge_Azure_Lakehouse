@@ -1,0 +1,92 @@
+{
+  "total_scenarios": 6,
+  "passed": 6,
+  "failed": 0,
+  "all_passed": true,
+  "scenarios": [
+    {
+      "scenario": "1 - Watermark Failure",
+      "initial_watermark_t0": "2025-06-02 10:00:00",
+      "failure_injected": "Simulated post-extraction crash + erroneous watermark jump to 2025-06-04 10:00:00",
+      "watermark_held_on_failure": true,
+      "rows_written_during_bad_jump": 0,
+      "recovery_action": "Restored committed watermark to T0 and replayed failed batch",
+      "rows_recovered": 2,
+      "final_unique_bills": 4,
+      "duplicate_count": 0,
+      "status": "PASSED"
+    },
+    {
+      "scenario": "2 - Duplicate CDC Delivery",
+      "rows_after_first_delivery": 2,
+      "rows_after_duplicate_replay": 2,
+      "duplicates_skipped_on_replay": 2,
+      "single_current_row_invariant": true,
+      "final_city": "Bengaluru",
+      "status": "PASSED"
+    },
+    {
+      "scenario": "3 - Out-of-Order Updates",
+      "events_order": "seq=20 (Hyderabad) arrived BEFORE seq=15 (STALE_MUMBAI)",
+      "stale_updates_rejected": 1,
+      "final_current_city": "Hyderabad",
+      "total_versions": 2,
+      "single_current_row_invariant": true,
+      "status": "PASSED"
+    },
+    {
+      "scenario": "4 - Schema Drift",
+      "drift_detected": true,
+      "missing_columns": [
+        "appointment_id"
+      ],
+      "unexpected_columns": [
+        "appt_id",
+        "triage_priority"
+      ],
+      "type_drift_detected": true,
+      "raw_preserved_at": "C:\\Users\\sasid\\AppData\\Local\\Temp\\tmpuu6w7y65\\raw_schema_drift_payload.csv",
+      "remediated_columns": [
+        "appointment_id",
+        "patient_id",
+        "clinic_id",
+        "appointment_datetime",
+        "appointment_status",
+        "booking_channel",
+        "updated_at",
+        "_extra_attributes_json"
+      ],
+      "extra_columns_preserved_in_json": [
+        "triage_priority"
+      ],
+      "aligned_to_contract": true,
+      "rows_preserved": 25,
+      "status": "PASSED"
+    },
+    {
+      "scenario": "5 - Partial Pipeline Failure",
+      "attempt_1_failure_caught": true,
+      "gold_blocked_before_recovery": true,
+      "attempt_2_resumed_stages": [
+        "silver_transform",
+        "gold_publish"
+      ],
+      "ingestion_not_duplicated": true,
+      "gold_published_after_recovery": true,
+      "status": "PASSED"
+    },
+    {
+      "scenario": "6 - Financial Mismatch",
+      "bill_id": "BIL-DRILL-1",
+      "initial_net_amount": 900.0,
+      "payment_received": 900.0,
+      "corrected_net_amount": 650.0,
+      "revenue_delta": -250.0,
+      "final_balance_due": -250.0,
+      "reconciliation_status_after_correction": "OVERPAID",
+      "row_count_after_merge": 1,
+      "no_double_counting": true,
+      "status": "PASSED"
+    }
+  ]
+}

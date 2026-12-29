@@ -1,0 +1,44 @@
+{
+  "layer": "gold",
+  "batch_id": "BATCH-MAIN-20261229044941",
+  "published": true,
+  "published_at": "2026-12-29T04:50:39.057103Z",
+  "tables": {
+    "gold_daily_appointments": {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_daily_appointments",
+      "version": 0,
+      "row_count": 10479,
+      "num_files": 1
+    },
+    "gold_clinic_performance": {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_clinic_performance",
+      "version": 0,
+      "row_count": 12,
+      "num_files": 1
+    },
+    "gold_monthly_revenue": {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_monthly_revenue",
+      "version": 0,
+      "row_count": 142,
+      "num_files": 1
+    },
+    "gold_billing_reconciliation": {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_billing_reconciliation",
+      "version": 0,
+      "row_count": 6200,
+      "num_files": 1
+    },
+    "gold_patient_visit_frequency": {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_patient_visit_frequency",
+      "version": 0,
+      "row_count": 3369,
+      "num_files": 1
+    },
+    "gold_clinic_scorecard": {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_clinic_scorecard",
+      "version": 0,
+      "row_count": 12,
+      "num_files": 1
+    }
+  }
+}

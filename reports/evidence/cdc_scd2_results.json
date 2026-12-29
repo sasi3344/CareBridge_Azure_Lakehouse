@@ -1,0 +1,103 @@
+{
+  "delete_strategy": {
+    "strategy": "soft_delete",
+    "alternatives_considered": "hard_delete, tombstone_table",
+    "justification": "Soft delete marks `is_deleted=True`, records `deleted_at` and `deletion_reason`, and closes the active SCD Type 2 row (`current_flag=False`, `effective_to=event_timestamp`). Unlike hard deletes, it preserves historical billing/visit foreign keys and audit lineage."
+  },
+  "patients_cdc_stats": {
+    "events_received": 108,
+    "inserted": 25,
+    "updated_new_version": 65,
+    "deleted_soft": 6,
+    "skipped_duplicate": 7,
+    "skipped_out_of_order": 5,
+    "skipped_no_change": 0
+  },
+  "clinics_cdc_stats": {
+    "events_received": 3,
+    "inserted": 0,
+    "updated_new_version": 2,
+    "deleted_soft": 1,
+    "skipped_duplicate": 0,
+    "skipped_out_of_order": 0,
+    "skipped_no_change": 0
+  },
+  "patients_invariant": {
+    "business_key": "patient_id",
+    "total_history_rows": 3596,
+    "current_rows": 3525,
+    "distinct_business_keys": 3525,
+    "duplicate_current_keys": 0,
+    "valid_single_current_invariant": true
+  },
+  "clinics_invariant": {
+    "business_key": "clinic_id",
+    "total_history_rows": 15,
+    "current_rows": 12,
+    "distinct_business_keys": 12,
+    "duplicate_current_keys": 0,
+    "valid_single_current_invariant": true
+  },
+  "pat_00001_history": [
+    {
+      "patient_id": "PAT-00001",
+      "full_name": "Riya Bhat",
+      "date_of_birth": null,
+      "city": "Delhi",
+      "registration_date": "2024-04-15",
+      "source_system": "CLINIC_OPD",
+      "effective_from": "2025-02-05 00:00:00",
+      "effective_to": "2025-06-01 09:00:00",
+      "current_flag": false,
+      "is_deleted": false,
+      "deleted_at": null,
+      "deletion_reason": null,
+      "last_source_sequence": 0,
+      "record_hash": "4e8f7cd95bc713cb",
+      "version_number": 1
+    },
+    {
+      "patient_id": "PAT-00001",
+      "full_name": "Aarav Sharma",
+      "date_of_birth": "1985-04-12",
+      "city": "Mumbai",
+      "registration_date": "2024-01-15",
+      "source_system": "EHR_CORE",
+      "effective_from": "2025-06-01 09:00:00",
+      "effective_to": "2025-08-15 14:30:00",
+      "current_flag": false,
+      "is_deleted": false,
+      "deleted_at": null,
+      "deletion_reason": null,
+      "last_source_sequence": 201,
+      "record_hash": "ee810fde5cb3b093",
+      "version_number": 2
+    },
+    {
+      "patient_id": "PAT-00001",
+      "full_name": "Aarav Sharma",
+      "date_of_birth": "1985-04-12",
+      "city": "Bengaluru",
+      "registration_date": "2024-01-15",
+      "source_system": "EHR_CORE",
+      "effective_from": "2025-08-15 14:30:00",
+      "effective_to": "9999-12-31 23:59:59",
+      "current_flag": true,
+      "is_deleted": false,
+      "deleted_at": null,
+      "deletion_reason": null,
+      "last_source_sequence": 205,
+      "record_hash": "0d6ddd4446cd8320",
+      "version_number": 3
+    }
+  ],
+  "pat_00001_as_of_2025_06_15": [
+    {
+      "patient_id": "PAT-00001",
+      "city": "Mumbai",
+      "effective_from": "2025-06-01 09:00:00",
+      "effective_to": "2025-08-15 14:30:00",
+      "version_number": 2
+    }
+  ]
+}

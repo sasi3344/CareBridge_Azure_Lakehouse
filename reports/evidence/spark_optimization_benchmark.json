@@ -1,0 +1,12 @@
+{
+  "benchmark": "PySpark Join & Caching Optimization",
+  "fact_rows_appointments": 16512,
+  "dim_rows_clinics": 12,
+  "baseline_shuffle_join_ms": 2237.2,
+  "optimized_broadcast_join_with_cache_fill_ms": 1819.38,
+  "optimized_broadcast_join_warm_cache_ms": 625.09,
+  "speedup_warm_vs_shuffle": 3.58,
+  "output_row_parity": true,
+  "cities_verified": 8,
+  "justification": "The clinics dimension is tiny (12 rows, < 5 KB). Broadcasting it eliminates network/disk shuffle of the 16k+ appointments fact table. Caching benefits repeated multi-KPI Gold aggregations over the same Silver table."
+}

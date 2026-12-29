@@ -1,0 +1,63 @@
+{
+  "layer": "bronze",
+  "batch_id": "BATCH-MAIN-20261229044941",
+  "tables": [
+    {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_clinics",
+      "version": 0,
+      "row_count": 12,
+      "num_files": 1,
+      "source_name": "clinics",
+      "table_name": "bronze_clinics"
+    },
+    {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_patients",
+      "version": 0,
+      "row_count": 3568,
+      "num_files": 1,
+      "source_name": "patients",
+      "table_name": "bronze_patients"
+    },
+    {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_appointments",
+      "version": 0,
+      "row_count": 16842,
+      "num_files": 1,
+      "source_name": "appointments",
+      "table_name": "bronze_appointments"
+    },
+    {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_visits",
+      "version": 0,
+      "row_count": 11345,
+      "num_files": 1,
+      "source_name": "visits",
+      "table_name": "bronze_visits"
+    },
+    {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_billing",
+      "version": 0,
+      "row_count": 6302,
+      "num_files": 1,
+      "source_name": "billing",
+      "table_name": "bronze_billing"
+    },
+    {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_payments",
+      "version": 0,
+      "row_count": 5868,
+      "num_files": 1,
+      "source_name": "payments",
+      "table_name": "bronze_payments"
+    },
+    {
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_cdc_changes",
+      "version": 0,
+      "row_count": 166,
+      "num_files": 1,
+      "source_name": "cdc_changes",
+      "table_name": "bronze_cdc_changes"
+    }
+  ],
+  "total_rows": 44103
+}

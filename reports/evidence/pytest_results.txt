@@ -1,0 +1,28 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.0, pytest-8.3.5, pluggy-1.7.0 -- C:\Users\sasid\AppData\Local\Programs\Python\Python310\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\sasid\.gemini\antigravity\scratch\CareBridge_Azure_Lakehouse
+plugins: anyio-4.8.0
+collecting ... collected 18 items
+
+tests/test_data_quality.py::test_validation_quarantines_invalid_financials_and_null_keys PASSED [  5%]
+tests/test_data_quality.py::test_publication_gate_blocks_on_critical_failure PASSED [ 11%]
+tests/test_data_quality.py::test_pii_masking_and_rbac_denied PASSED      [ 16%]
+tests/test_delta_merge.py::test_delta_merge_upsert_no_duplicates PASSED  [ 22%]
+tests/test_delta_merge.py::test_delta_schema_enforcement_and_evolution PASSED [ 27%]
+tests/test_end_to_end.py::test_end_to_end_outputs_exist_and_are_valid PASSED [ 33%]
+tests/test_ingestion.py::test_full_and_incremental_ingestion PASSED      [ 38%]
+tests/test_reconciliation.py::test_reconciliation_balanced_and_imbalanced PASSED [ 44%]
+tests/test_scd_type2.py::test_scd2_full_lifecycle_and_point_in_time PASSED [ 50%]
+tests/test_transformations.py::test_standardize_status_and_clinic_aliases PASSED [ 55%]
+tests/test_transformations.py::test_mixed_timestamp_parsing PASSED       [ 61%]
+tests/test_transformations.py::test_deterministic_deduplication_prefers_latest PASSED [ 66%]
+failure_tests/test_duplicate_cdc.py::test_duplicate_cdc_delivery PASSED  [ 72%]
+failure_tests/test_financial_mismatch.py::test_financial_mismatch PASSED [ 77%]
+failure_tests/test_out_of_order_updates.py::test_out_of_order_updates PASSED [ 83%]
+failure_tests/test_partial_failure.py::test_partial_pipeline_failure PASSED [ 88%]
+failure_tests/test_schema_drift.py::test_schema_drift PASSED             [ 94%]
+failure_tests/test_watermark_failure.py::test_watermark_failure PASSED   [100%]
+
+============================= 18 passed in 3.33s ==============================
+

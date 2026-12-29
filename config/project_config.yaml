@@ -1,0 +1,84 @@
+project:
+  name: CareBridge_Azure_Lakehouse
+  organization: CareBridge Healthcare Network
+  version: "1.0.0"
+  execution_mode: local_simulation
+  random_seed: 20260808
+  disclaimer: >-
+    Training hackathon project using 100% synthetic healthcare data.
+    Not a production healthcare compliance certification.
+
+paths:
+  synthetic: data/synthetic
+  landing: data/landing
+  raw: data/raw
+  silver: data/silver
+  gold: data/gold
+  quarantine: data/quarantine
+  state: data/state
+  logs: logs
+  reports: reports
+  evidence: reports/evidence
+  serving_db: data/gold/carebridge_serving.db
+
+dataset_volumes:
+  clinics: 12
+  patients: 3500
+  appointments: 16500
+  visits: 11200
+  billing: 6200
+  payments: 5800
+  cdc_events: 180
+
+spark:
+  app_name: CareBridgeLakehouse
+  master: "local[*]"
+  shuffle_partitions: 4
+  driver_memory: "2g"
+  java_home_fallback: "C:\\Program Files\\Java\\jdk-21"
+
+delta:
+  enable_cdf: true
+  optimize_zorder_enabled: true
+  retention_hours: 168  # 7 days default VACUUM retention
+
+ingestion:
+  max_retries: 3
+  retry_backoff_seconds: 0.25
+  watermark_store: data/state/watermarks.json
+  audit_log: data/state/ingestion_audit.jsonl
+  default_partition_strategy: "source={source_name}/ingest_date={ingest_date}/batch_id={batch_id}"
+
+cdc:
+  delete_strategy: soft_delete  # soft_delete | tombstone
+  soft_delete_justification: >-
+    Soft delete (is_deleted=true, deleted_at timestamp, closed SCD2 row) preserves
+    full auditability, billing traceability, and regulatory history in healthcare
+    analytics without destroying referenced foreign keys.
+
+security:
+  sensitive_columns:
+    patients:
+      - full_name
+      - date_of_birth
+  roles:
+    - name: INGESTION
+      description: Read sources; write landing and raw/bronze zones only.
+      allowed_zones: [synthetic, landing, raw]
+      can_read_pii: true
+      can_write_gold: false
+    - name: TRANSFORMATION
+      description: Read bronze/silver; write silver, gold, and quarantine zones.
+      allowed_zones: [raw, silver, gold, quarantine]
+      can_read_pii: true
+      can_write_gold: true
+    - name: ANALYTICS
+      description: Read-only access to approved Gold reporting views with PII masked/excluded.
+      allowed_zones: [gold]
+      can_read_pii: false
+      can_write_gold: false
+
+monitoring:
+  freshness_sla_hours: 24
+  alert_log: logs/alerts.jsonl
+  run_metadata_store: data/state/pipeline_runs.jsonl

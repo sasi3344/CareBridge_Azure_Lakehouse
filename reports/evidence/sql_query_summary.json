@@ -1,0 +1,379 @@
+{
+  "serving_db": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\carebridge_serving.db",
+  "gold_vs_sql_net_revenue_gold": 28399182.27,
+  "gold_vs_sql_net_revenue_sql": 28399182.27,
+  "gold_sql_parity_verified": true,
+  "queries": {
+    "Q1_daily_appointments": {
+      "title": "Daily appointments by clinic, city and booking channel",
+      "row_count": 15,
+      "sample_rows": [
+        {
+          "appointment_date": "2025-09-29",
+          "clinic_id": "CLN-001",
+          "clinic_name": "CareBridge Indiranagar",
+          "city": "Bengaluru",
+          "booking_channel": "PARTNER_REFERRAL",
+          "total_appointments": 1,
+          "completed_count": 1,
+          "cancelled_count": 0,
+          "no_show_count": 0
+        },
+        {
+          "appointment_date": "2025-09-29",
+          "clinic_id": "CLN-001",
+          "clinic_name": "CareBridge Indiranagar",
+          "city": "Bengaluru",
+          "booking_channel": "PHONE",
+          "total_appointments": 1,
+          "completed_count": 1,
+          "cancelled_count": 0,
+          "no_show_count": 0
+        },
+        {
+          "appointment_date": "2025-09-29",
+          "clinic_id": "CLN-001",
+          "clinic_name": "CareBridge Indiranagar",
+          "city": "Bengaluru",
+          "booking_channel": "WALK_IN",
+          "total_appointments": 1,
+          "completed_count": 1,
+          "cancelled_count": 0,
+          "no_show_count": 0
+        },
+        {
+          "appointment_date": "2025-09-29",
+          "clinic_id": "CLN-002",
+          "clinic_name": "CareBridge Koramangala",
+          "city": "Bengaluru",
+          "booking_channel": "PARTNER_REFERRAL",
+          "total_appointments": 1,
+          "completed_count": 1,
+          "cancelled_count": 0,
+          "no_show_count": 0
+        },
+        {
+          "appointment_date": "2025-09-29",
+          "clinic_id": "CLN-002",
+          "clinic_name": "CareBridge Koramangala",
+          "city": "Bengaluru",
+          "booking_channel": "WEB_PORTAL",
+          "total_appointments": 1,
+          "completed_count": 0,
+          "cancelled_count": 1,
+          "no_show_count": 0
+        }
+      ]
+    },
+    "Q2_clinic_rates": {
+      "title": "Appointment completion, cancellation and no-show rates by clinic",
+      "row_count": 12,
+      "sample_rows": [
+        {
+          "clinic_id": "CLN-012",
+          "clinic_name": "CareBridge Park Street",
+          "city": "Kolkata",
+          "region": "East",
+          "total_appointments": 1378,
+          "completion_rate_pct": 50.22,
+          "cancellation_rate_pct": 17.2,
+          "no_show_rate_pct": 11.25
+        },
+        {
+          "clinic_id": "CLN-001",
+          "clinic_name": "CareBridge Indiranagar",
+          "city": "Bengaluru",
+          "region": "South",
+          "total_appointments": 1350,
+          "completion_rate_pct": 50.07,
+          "cancellation_rate_pct": 17.33,
+          "no_show_rate_pct": 12.89
+        },
+        {
+          "clinic_id": "CLN-009",
+          "clinic_name": "CareBridge Saket",
+          "city": "Delhi",
+          "region": "North",
+          "total_appointments": 1357,
+          "completion_rate_pct": 49.89,
+          "cancellation_rate_pct": 17.83,
+          "no_show_rate_pct": 13.19
+        },
+        {
+          "clinic_id": "CLN-006",
+          "clinic_name": "CareBridge Velachery",
+          "city": "Chennai",
+          "region": "South",
+          "total_appointments": 1382,
+          "completion_rate_pct": 49.42,
+          "cancellation_rate_pct": 17.8,
+          "no_show_rate_pct": 12.52
+        },
+        {
+          "clinic_id": "CLN-005",
+          "clinic_name": "CareBridge Adyar",
+          "city": "Chennai",
+          "region": "South",
+          "total_appointments": 1357,
+          "completion_rate_pct": 48.78,
+          "cancellation_rate_pct": 18.94,
+          "no_show_rate_pct": 11.42
+        }
+      ]
+    },
+    "Q3_monthly_revenue": {
+      "title": "Monthly gross revenue, discounts and net revenue by clinic",
+      "row_count": 15,
+      "sample_rows": [
+        {
+          "revenue_month": "2025-12",
+          "clinic_id": "CLN-003",
+          "clinic_name": "CareBridge Banjara Hills",
+          "city": "Hyderabad",
+          "total_bills": 3,
+          "gross_revenue": 19296.54,
+          "total_discounts": 0.0,
+          "net_revenue": 19296.54
+        },
+        {
+          "revenue_month": "2025-12",
+          "clinic_id": "CLN-002",
+          "clinic_name": "CareBridge Koramangala",
+          "city": "Bengaluru",
+          "total_bills": 4,
+          "gross_revenue": 22463.96,
+          "total_discounts": 3339.79,
+          "net_revenue": 19124.17
+        },
+        {
+          "revenue_month": "2025-12",
+          "clinic_id": "CLN-010",
+          "clinic_name": "CareBridge Sector 62",
+          "city": "Noida",
+          "total_bills": 4,
+          "gross_revenue": 21105.92,
+          "total_discounts": 2442.31,
+          "net_revenue": 18663.61
+        },
+        {
+          "revenue_month": "2025-12",
+          "clinic_id": "CLN-001",
+          "clinic_name": "CareBridge Indiranagar",
+          "city": "Bengaluru",
+          "total_bills": 3,
+          "gross_revenue": 17840.03,
+          "total_discounts": 1725.92,
+          "net_revenue": 16114.11
+        },
+        {
+          "revenue_month": "2025-12",
+          "clinic_id": "CLN-009",
+          "clinic_name": "CareBridge Saket",
+          "city": "Delhi",
+          "total_bills": 3,
+          "gross_revenue": 9567.5,
+          "total_discounts": 120.67,
+          "net_revenue": 9446.83
+        }
+      ]
+    },
+    "Q4_billing_reconciliation": {
+      "title": "Billing/payment reconciliation (unpaid, partially paid, fully paid, overpaid)",
+      "row_count": 4,
+      "sample_rows": [
+        {
+          "reconciliation_status": "FULLY_PAID",
+          "bill_count": 2961,
+          "gross_amount": 14862621.18,
+          "discount_amount": 1214312.04,
+          "net_amount": 13648309.14,
+          "total_paid": 13648309.14,
+          "balance_due": 0.0
+        },
+        {
+          "reconciliation_status": "UNPAID",
+          "bill_count": 1660,
+          "gross_amount": 8285240.97,
+          "discount_amount": 718236.43,
+          "net_amount": 7567004.54,
+          "total_paid": 0.0,
+          "balance_due": 7567004.54
+        },
+        {
+          "reconciliation_status": "PARTIALLY_PAID",
+          "bill_count": 943,
+          "gross_amount": 4725616.16,
+          "discount_amount": 398892.55,
+          "net_amount": 4326723.61,
+          "total_paid": 1915518.96,
+          "balance_due": 2411204.65
+        },
+        {
+          "reconciliation_status": "OVERPAID",
+          "bill_count": 636,
+          "gross_amount": 3126751.82,
+          "discount_amount": 269606.84,
+          "net_amount": 2857144.98,
+          "total_paid": 2976619.74,
+          "balance_due": -119474.76
+        }
+      ]
+    },
+    "Q5_patient_visit_frequency": {
+      "title": "Patient visit frequency (synthetic patient_id only, NO PII)",
+      "row_count": 15,
+      "sample_rows": [
+        {
+          "patient_id": "PAT-01588",
+          "total_visits": 11,
+          "unique_clinics_visited": 7,
+          "first_visit_date": "2025-02-04",
+          "last_visit_date": "2025-09-20"
+        },
+        {
+          "patient_id": "PAT-00449",
+          "total_visits": 10,
+          "unique_clinics_visited": 7,
+          "first_visit_date": "2025-02-04",
+          "last_visit_date": "2025-08-31"
+        },
+        {
+          "patient_id": "PAT-01298",
+          "total_visits": 10,
+          "unique_clinics_visited": 7,
+          "first_visit_date": "2025-01-26",
+          "last_visit_date": "2025-09-03"
+        },
+        {
+          "patient_id": "PAT-02371",
+          "total_visits": 10,
+          "unique_clinics_visited": 6,
+          "first_visit_date": "2025-03-08",
+          "last_visit_date": "2025-12-04"
+        },
+        {
+          "patient_id": "PAT-02905",
+          "total_visits": 10,
+          "unique_clinics_visited": 7,
+          "first_visit_date": "2025-01-09",
+          "last_visit_date": "2025-09-09"
+        }
+      ]
+    },
+    "Q6_clinic_scorecard": {
+      "title": "Clinic operational scorecard (appointments + visits + billing + revenue)",
+      "row_count": 12,
+      "sample_rows": [
+        {
+          "clinic_id": "CLN-002",
+          "clinic_name": "CareBridge Koramangala",
+          "city": "Bengaluru",
+          "total_appointments": 1401,
+          "completion_rate_pct": 48.54,
+          "total_visits": 957,
+          "total_bills": 554,
+          "net_revenue": 2500486.16,
+          "total_collected": 1651987.4,
+          "collection_rate_pct": 66.07,
+          "unpaid_bills": 138,
+          "overpaid_bills": 69
+        },
+        {
+          "clinic_id": "CLN-005",
+          "clinic_name": "CareBridge Adyar",
+          "city": "Chennai",
+          "total_appointments": 1357,
+          "completion_rate_pct": 48.78,
+          "total_visits": 940,
+          "total_bills": 511,
+          "net_revenue": 2443762.57,
+          "total_collected": 1615100.0,
+          "collection_rate_pct": 66.09,
+          "unpaid_bills": 138,
+          "overpaid_bills": 62
+        },
+        {
+          "clinic_id": "CLN-010",
+          "clinic_name": "CareBridge Sector 62",
+          "city": "Noida",
+          "total_appointments": 1352,
+          "completion_rate_pct": 45.04,
+          "total_visits": 920,
+          "total_bills": 519,
+          "net_revenue": 2430446.7,
+          "total_collected": 1489800.17,
+          "collection_rate_pct": 61.3,
+          "unpaid_bills": 144,
+          "overpaid_bills": 56
+        },
+        {
+          "clinic_id": "CLN-004",
+          "clinic_name": "CareBridge Gachibowli",
+          "city": "Hyderabad",
+          "total_appointments": 1389,
+          "completion_rate_pct": 47.88,
+          "total_visits": 926,
+          "total_bills": 505,
+          "net_revenue": 2385781.92,
+          "total_collected": 1530155.93,
+          "collection_rate_pct": 64.14,
+          "unpaid_bills": 134,
+          "overpaid_bills": 47
+        },
+        {
+          "clinic_id": "CLN-008",
+          "clinic_name": "CareBridge Hinjewadi",
+          "city": "Pune",
+          "total_appointments": 1370,
+          "completion_rate_pct": 45.69,
+          "total_visits": 911,
+          "total_bills": 535,
+          "net_revenue": 2369958.61,
+          "total_collected": 1513003.55,
+          "collection_rate_pct": 63.84,
+          "unpaid_bills": 154,
+          "overpaid_bills": 49
+        }
+      ]
+    },
+    "Q7_scd2_historical_lookup": {
+      "title": "Historical SCD Type 2 patient lookup valid on 2025-06-15",
+      "row_count": 3,
+      "sample_rows": [
+        {
+          "patient_id": "PAT-00001",
+          "full_name_masked": "A***S*** (#ADDF51)",
+          "city": "Mumbai",
+          "source_system": "EHR_CORE",
+          "effective_from": "2025-06-01 09:00:00",
+          "effective_to": "2025-08-15 14:30:00",
+          "current_flag": 0,
+          "is_deleted": 0,
+          "version_number": 2
+        },
+        {
+          "patient_id": "PAT-00002",
+          "full_name_masked": "M***K*** (#27C9D6)",
+          "city": "Mumbai",
+          "source_system": "EHR_CORE",
+          "effective_from": "2025-02-01 00:00:00",
+          "effective_to": "9999-12-31 23:59:59",
+          "current_flag": 1,
+          "is_deleted": 0,
+          "version_number": 1
+        },
+        {
+          "patient_id": "PAT-00003",
+          "full_name_masked": "A***K*** (#EF05F5)",
+          "city": "Mumbai",
+          "source_system": "PARTNER_PORTAL",
+          "effective_from": "2025-02-16 00:00:00",
+          "effective_to": "2025-07-12 02:00:00",
+          "current_flag": 0,
+          "is_deleted": 0,
+          "version_number": 1
+        }
+      ]
+    }
+  }
+}

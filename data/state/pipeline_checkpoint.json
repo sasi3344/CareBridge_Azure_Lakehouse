@@ -1,0 +1,110 @@
+{
+  "batch_id": "BATCH-MAIN-20261229044941",
+  "stages": {
+    "synthetic_data_generation": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:49:44.963759Z",
+      "details": {
+        "duration_s": 2.98
+      }
+    },
+    "metadata_driven_ingestion": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:49:46.595220Z",
+      "details": {
+        "duration_s": 1.599
+      }
+    },
+    "incremental_watermark_check": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:49:47.185498Z",
+      "details": {
+        "duration_s": 0.556
+      }
+    },
+    "bronze_processing": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:49:48.730286Z",
+      "details": {
+        "duration_s": 1.517
+      }
+    },
+    "silver_transformations": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:31.910125Z",
+      "details": {
+        "duration_s": 43.131
+      }
+    },
+    "schema_enforcement_demo": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:32.107457Z",
+      "details": {
+        "duration_s": 0.156
+      }
+    },
+    "cdc_and_scd2_processing": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:33.093196Z",
+      "details": {
+        "duration_s": 0.943
+      }
+    },
+    "billing_corrections": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:33.573679Z",
+      "details": {
+        "duration_s": 0.439
+      }
+    },
+    "quality_and_reconciliation": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:34.008890Z",
+      "details": {
+        "duration_s": 0.398
+      }
+    },
+    "gold_publication": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:39.088134Z",
+      "details": {
+        "duration_s": 5.038
+      }
+    },
+    "sql_serving_load": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:39.646862Z",
+      "details": {
+        "duration_s": 0.488
+      }
+    },
+    "sql_business_queries": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:39.779537Z",
+      "details": {
+        "duration_s": 0.099
+      }
+    },
+    "security_validation": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:39.812058Z",
+      "details": {
+        "duration_s": 0.005
+      }
+    },
+    "freshness_monitoring": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:39.897723Z",
+      "details": {
+        "duration_s": 0.057
+      }
+    },
+    "spark_optimization_benchmark": {
+      "status": "SUCCEEDED",
+      "updated_at": "2026-12-29T04:50:46.090971Z",
+      "details": {
+        "duration_s": 6.165
+      }
+    }
+  }
+}

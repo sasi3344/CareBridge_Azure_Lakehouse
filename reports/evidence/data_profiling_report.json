@@ -1,0 +1,338 @@
+{
+  "seed": 20260808,
+  "generated_at": "2026-12-29T04:49:44.951755Z",
+  "datasets": [
+    {
+      "dataset": "clinics.csv",
+      "row_count": 12,
+      "column_count": 5,
+      "columns": [
+        "clinic_id",
+        "clinic_name",
+        "city",
+        "region",
+        "active_flag"
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key_columns": [
+        "clinic_id"
+      ],
+      "primary_key_duplicate_rows": 0,
+      "null_or_empty_counts": {
+        "clinic_id": 0,
+        "clinic_name": 0,
+        "city": 0,
+        "region": 0,
+        "active_flag": 0
+      },
+      "distinct_counts": {
+        "clinic_id": 12,
+        "clinic_name": 12,
+        "city": 8,
+        "region": 4,
+        "active_flag": 2
+      }
+    },
+    {
+      "dataset": "patients.csv",
+      "row_count": 3568,
+      "column_count": 7,
+      "columns": [
+        "patient_id",
+        "full_name",
+        "date_of_birth",
+        "city",
+        "registration_date",
+        "source_system",
+        "updated_at"
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key_columns": [
+        "patient_id"
+      ],
+      "primary_key_duplicate_rows": 67,
+      "null_or_empty_counts": {
+        "patient_id": 8,
+        "full_name": 0,
+        "date_of_birth": 0,
+        "city": 78,
+        "registration_date": 0,
+        "source_system": 0,
+        "updated_at": 0
+      },
+      "distinct_counts": {
+        "patient_id": 3501,
+        "full_name": 607,
+        "date_of_birth": 3285,
+        "city": 9,
+        "registration_date": 660,
+        "source_system": 4,
+        "updated_at": 3307
+      }
+    },
+    {
+      "dataset": "appointments.csv",
+      "row_count": 16842,
+      "column_count": 7,
+      "columns": [
+        "appointment_id",
+        "patient_id",
+        "clinic_id",
+        "appointment_datetime",
+        "appointment_status",
+        "booking_channel",
+        "updated_at"
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key_columns": [
+        "appointment_id"
+      ],
+      "primary_key_duplicate_rows": 269,
+      "null_or_empty_counts": {
+        "appointment_id": 20,
+        "patient_id": 0,
+        "clinic_id": 0,
+        "appointment_datetime": 0,
+        "appointment_status": 0,
+        "booking_channel": 332,
+        "updated_at": 0
+      },
+      "distinct_counts": {
+        "appointment_id": 16573,
+        "patient_id": 3474,
+        "clinic_id": 17,
+        "appointment_datetime": 11657,
+        "appointment_status": 22,
+        "booking_channel": 6,
+        "updated_at": 13804
+      }
+    },
+    {
+      "dataset": "visits.csv",
+      "row_count": 11345,
+      "column_count": 7,
+      "columns": [
+        "visit_id",
+        "appointment_id",
+        "patient_id",
+        "clinic_id",
+        "visit_datetime",
+        "visit_type",
+        "visit_status"
+      ],
+      "exact_duplicate_rows": 120,
+      "primary_key_columns": [
+        "visit_id"
+      ],
+      "primary_key_duplicate_rows": 120,
+      "null_or_empty_counts": {
+        "visit_id": 0,
+        "appointment_id": 0,
+        "patient_id": 0,
+        "clinic_id": 0,
+        "visit_datetime": 0,
+        "visit_type": 0,
+        "visit_status": 0
+      },
+      "distinct_counts": {
+        "visit_id": 11225,
+        "appointment_id": 11200,
+        "patient_id": 3369,
+        "clinic_id": 13,
+        "visit_datetime": 11022,
+        "visit_type": 5,
+        "visit_status": 7
+      }
+    },
+    {
+      "dataset": "billing.csv",
+      "row_count": 6302,
+      "column_count": 8,
+      "columns": [
+        "bill_id",
+        "visit_id",
+        "bill_date",
+        "gross_amount",
+        "discount_amount",
+        "net_amount",
+        "bill_status",
+        "updated_at"
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key_columns": [
+        "bill_id"
+      ],
+      "primary_key_duplicate_rows": 80,
+      "null_or_empty_counts": {
+        "bill_id": 0,
+        "visit_id": 0,
+        "bill_date": 0,
+        "gross_amount": 0,
+        "discount_amount": 0,
+        "net_amount": 0,
+        "bill_status": 0,
+        "updated_at": 0
+      },
+      "distinct_counts": {
+        "bill_id": 6222,
+        "visit_id": 6200,
+        "bill_date": 298,
+        "gross_amount": 6192,
+        "discount_amount": 4072,
+        "net_amount": 6174,
+        "bill_status": 8,
+        "updated_at": 6135
+      }
+    },
+    {
+      "dataset": "payments.csv",
+      "row_count": 5868,
+      "column_count": 6,
+      "columns": [
+        "payment_id",
+        "bill_id",
+        "payment_datetime",
+        "payment_amount",
+        "payment_status",
+        "payment_reference"
+      ],
+      "exact_duplicate_rows": 60,
+      "primary_key_columns": [
+        "payment_id"
+      ],
+      "primary_key_duplicate_rows": 60,
+      "null_or_empty_counts": {
+        "payment_id": 0,
+        "bill_id": 0,
+        "payment_datetime": 0,
+        "payment_amount": 0,
+        "payment_status": 0,
+        "payment_reference": 94
+      },
+      "distinct_counts": {
+        "payment_id": 5808,
+        "bill_id": 5196,
+        "payment_datetime": 2815,
+        "payment_amount": 5157,
+        "payment_status": 7,
+        "payment_reference": 5716
+      }
+    },
+    {
+      "dataset": "cdc_changes.json",
+      "row_count": 166,
+      "column_count": 6,
+      "columns": [
+        "entity",
+        "business_key",
+        "operation",
+        "source_sequence",
+        "event_timestamp",
+        "payload"
+      ],
+      "exact_duplicate_rows": 7,
+      "primary_key_columns": [
+        "entity",
+        "business_key",
+        "source_sequence"
+      ],
+      "primary_key_duplicate_rows": 7,
+      "null_or_empty_counts": {
+        "entity": 0,
+        "business_key": 0,
+        "operation": 0,
+        "source_sequence": 0,
+        "event_timestamp": 0,
+        "payload": 0
+      },
+      "distinct_counts": {
+        "entity": 3,
+        "business_key": 147,
+        "operation": 3,
+        "source_sequence": 157,
+        "event_timestamp": 95,
+        "payload": 159
+      }
+    },
+    {
+      "dataset": "billing_corrections_batch2.csv",
+      "row_count": 15,
+      "column_count": 9,
+      "columns": [
+        "bill_id",
+        "visit_id",
+        "bill_date",
+        "gross_amount",
+        "discount_amount",
+        "net_amount",
+        "bill_status",
+        "updated_at",
+        "correction_reason"
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key_columns": [
+        "bill_id"
+      ],
+      "primary_key_duplicate_rows": 0,
+      "null_or_empty_counts": {
+        "bill_id": 0,
+        "visit_id": 0,
+        "bill_date": 0,
+        "gross_amount": 0,
+        "discount_amount": 0,
+        "net_amount": 0,
+        "bill_status": 0,
+        "updated_at": 0,
+        "correction_reason": 0
+      },
+      "distinct_counts": {
+        "bill_id": 15,
+        "visit_id": 15,
+        "bill_date": 15,
+        "gross_amount": 15,
+        "discount_amount": 12,
+        "net_amount": 15,
+        "bill_status": 1,
+        "updated_at": 1,
+        "correction_reason": 2
+      }
+    },
+    {
+      "dataset": "lab_results.csv",
+      "row_count": 500,
+      "column_count": 7,
+      "columns": [
+        "lab_result_id",
+        "visit_id",
+        "patient_id",
+        "clinic_id",
+        "test_code",
+        "result_status",
+        "result_datetime"
+      ],
+      "exact_duplicate_rows": 0,
+      "primary_key_columns": [
+        "lab_result_id"
+      ],
+      "primary_key_duplicate_rows": 0,
+      "null_or_empty_counts": {
+        "lab_result_id": 0,
+        "visit_id": 0,
+        "patient_id": 0,
+        "clinic_id": 0,
+        "test_code": 0,
+        "result_status": 0,
+        "result_datetime": 0
+      },
+      "distinct_counts": {
+        "lab_result_id": 500,
+        "visit_id": 500,
+        "patient_id": 459,
+        "clinic_id": 12,
+        "test_code": 5,
+        "result_status": 3,
+        "result_datetime": 1
+      }
+    }
+  ]
+}

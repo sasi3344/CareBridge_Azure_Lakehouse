@@ -1,0 +1,833 @@
+{
+  "batch_id": "BATCH-MAIN-20261229044941",
+  "started_at": "2026-12-29T04:49:41.983857Z",
+  "execution_mode": "local_simulation",
+  "stages": {
+    "data_generation": {
+      "dataset_count": 9
+    },
+    "ingestion": {
+      "pipeline_run_id": "RUN-8043A8106A",
+      "batch_id": "BATCH-MAIN-20261229044941",
+      "ingest_date": "2026-12-29",
+      "total_sources": 7,
+      "succeeded_sources": 7,
+      "failed_sources": 0,
+      "results": [
+        {
+          "pipeline_run_id": "RUN-8043A8106A",
+          "batch_id": "BATCH-MAIN-20261229044941",
+          "source_name": "clinics",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\clinics.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=clinics\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=clinics\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941\\original_clinics.csv",
+          "file_checksum_sha256": "3e9cbff3529604744439ffafdd25de9740d7e2ce753f87d25a42ca35fa92d484",
+          "load_type": "full",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:45.023842Z",
+          "end_time": "2026-12-29T04:49:45.064703Z",
+          "status": "SUCCEEDED",
+          "rows_read": 12,
+          "rows_written": 12,
+          "rows_rejected": 0,
+          "watermark_column": null,
+          "watermark_before": null,
+          "watermark_after": null,
+          "error_details": null
+        },
+        {
+          "pipeline_run_id": "RUN-8043A8106A",
+          "batch_id": "BATCH-MAIN-20261229044941",
+          "source_name": "patients",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\patients.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=patients\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=patients\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941\\original_patients.csv",
+          "file_checksum_sha256": "ee39232c948c50bd9a86d71e604c36c7b24bb3eef392a78365910681a9faf41c",
+          "load_type": "incremental",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:45.098713Z",
+          "end_time": "2026-12-29T04:49:45.234706Z",
+          "status": "SUCCEEDED",
+          "rows_read": 3568,
+          "rows_written": 3568,
+          "rows_rejected": 0,
+          "watermark_column": "updated_at",
+          "watermark_before": null,
+          "watermark_after": "2025-12-02 04:00:00",
+          "error_details": null
+        },
+        {
+          "pipeline_run_id": "RUN-8043A8106A",
+          "batch_id": "BATCH-MAIN-20261229044941",
+          "source_name": "appointments",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\appointments.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=appointments\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=appointments\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941\\original_appointments.csv",
+          "file_checksum_sha256": "36844e78a82292d78591ed63422fd707165f6edb2e80cbcbf599be5a032598b1",
+          "load_type": "incremental",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:45.264066Z",
+          "end_time": "2026-12-29T04:49:45.690216Z",
+          "status": "SUCCEEDED",
+          "rows_read": 16842,
+          "rows_written": 16842,
+          "rows_rejected": 0,
+          "watermark_column": "updated_at",
+          "watermark_before": null,
+          "watermark_after": "2025-12-09 23:00:00",
+          "error_details": null
+        },
+        {
+          "pipeline_run_id": "RUN-8043A8106A",
+          "batch_id": "BATCH-MAIN-20261229044941",
+          "source_name": "visits",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\visits.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=visits\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=visits\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941\\original_visits.csv",
+          "file_checksum_sha256": "007ccd63d1dce8917348defb4728d27ace82d1c0ca25b32b0eb82326de2275d3",
+          "load_type": "incremental",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:45.725327Z",
+          "end_time": "2026-12-29T04:49:46.058970Z",
+          "status": "SUCCEEDED",
+          "rows_read": 11345,
+          "rows_written": 11345,
+          "rows_rejected": 0,
+          "watermark_column": "visit_datetime",
+          "watermark_before": null,
+          "watermark_after": "2025-12-09 19:47:00",
+          "error_details": null
+        },
+        {
+          "pipeline_run_id": "RUN-8043A8106A",
+          "batch_id": "BATCH-MAIN-20261229044941",
+          "source_name": "billing",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\billing.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=billing\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=billing\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941\\original_billing.csv",
+          "file_checksum_sha256": "c6ca3cd6f86b017aaaa52cfdd217994c0468eaea8b1bde3ba1b2482e3aa492fe",
+          "load_type": "incremental",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:46.105988Z",
+          "end_time": "2026-12-29T04:49:46.253347Z",
+          "status": "SUCCEEDED",
+          "rows_read": 6302,
+          "rows_written": 6302,
+          "rows_rejected": 0,
+          "watermark_column": "updated_at",
+          "watermark_before": null,
+          "watermark_after": "2025-12-27 13:10:00",
+          "error_details": null
+        },
+        {
+          "pipeline_run_id": "RUN-8043A8106A",
+          "batch_id": "BATCH-MAIN-20261229044941",
+          "source_name": "payments",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\payments.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=payments\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=payments\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941\\original_payments.csv",
+          "file_checksum_sha256": "c2f81ac4c23f4d2fc86635d13dd50b3c292372657456e8601629bc1726e4a50e",
+          "load_type": "incremental",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:46.311376Z",
+          "end_time": "2026-12-29T04:49:46.458737Z",
+          "status": "SUCCEEDED",
+          "rows_read": 5868,
+          "rows_written": 5868,
+          "rows_rejected": 0,
+          "watermark_column": "payment_datetime",
+          "watermark_before": null,
+          "watermark_after": "2025-12-25 16:00:00",
+          "error_details": null
+        },
+        {
+          "pipeline_run_id": "RUN-8043A8106A",
+          "batch_id": "BATCH-MAIN-20261229044941",
+          "source_name": "cdc_changes",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\cdc_changes.json",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=cdc_changes\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=cdc_changes\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941\\original_cdc_changes.json",
+          "file_checksum_sha256": "c572c606a1155e0a5beccd352e6b694946c381b8db7f421ed2d1f32769a04030",
+          "load_type": "full",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:46.497875Z",
+          "end_time": "2026-12-29T04:49:46.575091Z",
+          "status": "SUCCEEDED",
+          "rows_read": 166,
+          "rows_written": 166,
+          "rows_rejected": 0,
+          "watermark_column": "event_timestamp",
+          "watermark_before": null,
+          "watermark_after": null,
+          "error_details": null
+        }
+      ]
+    },
+    "incremental_check": {
+      "pipeline_run_id": "RUN-CBEA018032",
+      "batch_id": "BATCH-MAIN-20261229044941-INC-CHECK",
+      "ingest_date": "2026-12-29",
+      "total_sources": 3,
+      "succeeded_sources": 3,
+      "failed_sources": 0,
+      "results": [
+        {
+          "pipeline_run_id": "RUN-CBEA018032",
+          "batch_id": "BATCH-MAIN-20261229044941-INC-CHECK",
+          "source_name": "patients",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\patients.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=patients\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941-INC-CHECK",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=patients\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941-INC-CHECK\\original_patients.csv",
+          "file_checksum_sha256": "ee39232c948c50bd9a86d71e604c36c7b24bb3eef392a78365910681a9faf41c",
+          "load_type": "incremental",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:46.668586Z",
+          "end_time": "2026-12-29T04:49:46.781832Z",
+          "status": "SUCCEEDED",
+          "rows_read": 3568,
+          "rows_written": 0,
+          "rows_rejected": 0,
+          "watermark_column": "updated_at",
+          "watermark_before": "2025-12-02 04:00:00",
+          "watermark_after": "2025-12-02 04:00:00",
+          "error_details": null
+        },
+        {
+          "pipeline_run_id": "RUN-CBEA018032",
+          "batch_id": "BATCH-MAIN-20261229044941-INC-CHECK",
+          "source_name": "appointments",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\appointments.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=appointments\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941-INC-CHECK",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=appointments\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941-INC-CHECK\\original_appointments.csv",
+          "file_checksum_sha256": "36844e78a82292d78591ed63422fd707165f6edb2e80cbcbf599be5a032598b1",
+          "load_type": "incremental",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:46.812817Z",
+          "end_time": "2026-12-29T04:49:47.059083Z",
+          "status": "SUCCEEDED",
+          "rows_read": 16842,
+          "rows_written": 0,
+          "rows_rejected": 0,
+          "watermark_column": "updated_at",
+          "watermark_before": "2025-12-09 23:00:00",
+          "watermark_after": "2025-12-09 23:00:00",
+          "error_details": null
+        },
+        {
+          "pipeline_run_id": "RUN-CBEA018032",
+          "batch_id": "BATCH-MAIN-20261229044941-INC-CHECK",
+          "source_name": "billing",
+          "source_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\synthetic\\billing.csv",
+          "raw_target_dir": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=billing\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941-INC-CHECK",
+          "original_file_preserved": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\source=billing\\ingest_date=2026-12-29\\batch_id=BATCH-MAIN-20261229044941-INC-CHECK\\original_billing.csv",
+          "file_checksum_sha256": "c6ca3cd6f86b017aaaa52cfdd217994c0468eaea8b1bde3ba1b2482e3aa492fe",
+          "load_type": "incremental",
+          "attempt": 1,
+          "start_time": "2026-12-29T04:49:47.098151Z",
+          "end_time": "2026-12-29T04:49:47.162276Z",
+          "status": "SUCCEEDED",
+          "rows_read": 6302,
+          "rows_written": 0,
+          "rows_rejected": 0,
+          "watermark_column": "updated_at",
+          "watermark_before": "2025-12-27 13:10:00",
+          "watermark_after": "2025-12-27 13:10:00",
+          "error_details": null
+        }
+      ]
+    },
+    "bronze": {
+      "layer": "bronze",
+      "batch_id": "BATCH-MAIN-20261229044941",
+      "tables": [
+        {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_clinics",
+          "version": 0,
+          "row_count": 12,
+          "num_files": 1,
+          "source_name": "clinics",
+          "table_name": "bronze_clinics"
+        },
+        {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_patients",
+          "version": 0,
+          "row_count": 3568,
+          "num_files": 1,
+          "source_name": "patients",
+          "table_name": "bronze_patients"
+        },
+        {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_appointments",
+          "version": 0,
+          "row_count": 16842,
+          "num_files": 1,
+          "source_name": "appointments",
+          "table_name": "bronze_appointments"
+        },
+        {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_visits",
+          "version": 0,
+          "row_count": 11345,
+          "num_files": 1,
+          "source_name": "visits",
+          "table_name": "bronze_visits"
+        },
+        {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_billing",
+          "version": 0,
+          "row_count": 6302,
+          "num_files": 1,
+          "source_name": "billing",
+          "table_name": "bronze_billing"
+        },
+        {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_payments",
+          "version": 0,
+          "row_count": 5868,
+          "num_files": 1,
+          "source_name": "payments",
+          "table_name": "bronze_payments"
+        },
+        {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\raw\\delta\\bronze_cdc_changes",
+          "version": 0,
+          "row_count": 166,
+          "num_files": 1,
+          "source_name": "cdc_changes",
+          "table_name": "bronze_cdc_changes"
+        }
+      ],
+      "total_rows": 44103
+    },
+    "silver": {
+      "spark_trim_used": true,
+      "entity_metrics": {
+        "clinics": {
+          "accepted_records": 12,
+          "rejected_records": 0,
+          "warning_unusual_status": 0,
+          "warning_late_arriving": 0,
+          "warning_optional_null": 0,
+          "crit_null_pk": 0,
+          "crit_invalid_ts": 0,
+          "crit_unknown_clinic": 0,
+          "crit_fk_violation": 0,
+          "crit_invalid_financial": 0,
+          "total_records": 12,
+          "duplicate_records": 0,
+          "clinic_aliases_normalized": 0
+        },
+        "patients": {
+          "accepted_records": 3500,
+          "rejected_records": 8,
+          "warning_unusual_status": 0,
+          "warning_late_arriving": 0,
+          "warning_optional_null": 77,
+          "crit_null_pk": 8,
+          "crit_invalid_ts": 0,
+          "crit_unknown_clinic": 0,
+          "crit_fk_violation": 0,
+          "crit_invalid_financial": 0,
+          "total_records": 3568,
+          "duplicate_records": 60
+        },
+        "appointments": {
+          "accepted_records": 16512,
+          "rejected_records": 80,
+          "warning_unusual_status": 27,
+          "warning_late_arriving": 1193,
+          "warning_optional_null": 325,
+          "crit_null_pk": 20,
+          "crit_invalid_ts": 25,
+          "crit_unknown_clinic": 20,
+          "crit_fk_violation": 15,
+          "crit_invalid_financial": 0,
+          "total_records": 16842,
+          "duplicate_records": 250,
+          "clinic_aliases_normalized": 91,
+          "raw_unusual_status_count": 27
+        },
+        "visits": {
+          "accepted_records": 11200,
+          "rejected_records": 25,
+          "warning_unusual_status": 0,
+          "warning_late_arriving": 0,
+          "warning_optional_null": 0,
+          "crit_null_pk": 0,
+          "crit_invalid_ts": 10,
+          "crit_unknown_clinic": 15,
+          "crit_fk_violation": 0,
+          "crit_invalid_financial": 0,
+          "total_records": 11345,
+          "duplicate_records": 120,
+          "clinic_aliases_normalized": 0,
+          "raw_unusual_status_count": 0
+        },
+        "billing": {
+          "accepted_records": 6200,
+          "rejected_records": 22,
+          "warning_unusual_status": 0,
+          "warning_late_arriving": 375,
+          "warning_optional_null": 0,
+          "crit_null_pk": 0,
+          "crit_invalid_ts": 0,
+          "crit_unknown_clinic": 0,
+          "crit_fk_violation": 0,
+          "crit_invalid_financial": 22,
+          "total_records": 6302,
+          "duplicate_records": 80,
+          "raw_unusual_status_count": 0
+        },
+        "payments": {
+          "accepted_records": 5800,
+          "rejected_records": 8,
+          "warning_unusual_status": 0,
+          "warning_late_arriving": 0,
+          "warning_optional_null": 93,
+          "crit_null_pk": 0,
+          "crit_invalid_ts": 0,
+          "crit_unknown_clinic": 0,
+          "crit_fk_violation": 0,
+          "crit_invalid_financial": 8,
+          "total_records": 5868,
+          "duplicate_records": 60,
+          "raw_unusual_status_count": 0
+        }
+      }
+    },
+    "schema_demo": {
+      "batch_id": "BATCH-MAIN-20261229044941",
+      "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\silver\\_schema_demo",
+      "schema_enforcement_blocked": true,
+      "schema_enforcement_error": "Cannot cast schema, number of fields does not match: 4 vs 3",
+      "controlled_evolution_succeeded": true,
+      "evolved_version": 1,
+      "evolved_row_count": 2
+    },
+    "cdc_scd2": {
+      "delete_strategy": {
+        "strategy": "soft_delete",
+        "alternatives_considered": "hard_delete, tombstone_table",
+        "justification": "Soft delete marks `is_deleted=True`, records `deleted_at` and `deletion_reason`, and closes the active SCD Type 2 row (`current_flag=False`, `effective_to=event_timestamp`). Unlike hard deletes, it preserves historical billing/visit foreign keys and audit lineage."
+      },
+      "patients_cdc_stats": {
+        "events_received": 108,
+        "inserted": 25,
+        "updated_new_version": 65,
+        "deleted_soft": 6,
+        "skipped_duplicate": 7,
+        "skipped_out_of_order": 5,
+        "skipped_no_change": 0
+      },
+      "clinics_cdc_stats": {
+        "events_received": 3,
+        "inserted": 0,
+        "updated_new_version": 2,
+        "deleted_soft": 1,
+        "skipped_duplicate": 0,
+        "skipped_out_of_order": 0,
+        "skipped_no_change": 0
+      },
+      "patients_invariant": {
+        "business_key": "patient_id",
+        "total_history_rows": 3596,
+        "current_rows": 3525,
+        "distinct_business_keys": 3525,
+        "duplicate_current_keys": 0,
+        "valid_single_current_invariant": true
+      },
+      "clinics_invariant": {
+        "business_key": "clinic_id",
+        "total_history_rows": 15,
+        "current_rows": 12,
+        "distinct_business_keys": 12,
+        "duplicate_current_keys": 0,
+        "valid_single_current_invariant": true
+      },
+      "pat_00001_history": [
+        {
+          "patient_id": "PAT-00001",
+          "full_name": "Riya Bhat",
+          "date_of_birth": null,
+          "city": "Delhi",
+          "registration_date": "2024-04-15",
+          "source_system": "CLINIC_OPD",
+          "effective_from": "2025-02-05 00:00:00",
+          "effective_to": "2025-06-01 09:00:00",
+          "current_flag": false,
+          "is_deleted": false,
+          "deleted_at": null,
+          "deletion_reason": null,
+          "last_source_sequence": 0,
+          "record_hash": "4e8f7cd95bc713cb",
+          "version_number": 1
+        },
+        {
+          "patient_id": "PAT-00001",
+          "full_name": "Aarav Sharma",
+          "date_of_birth": "1985-04-12",
+          "city": "Mumbai",
+          "registration_date": "2024-01-15",
+          "source_system": "EHR_CORE",
+          "effective_from": "2025-06-01 09:00:00",
+          "effective_to": "2025-08-15 14:30:00",
+          "current_flag": false,
+          "is_deleted": false,
+          "deleted_at": null,
+          "deletion_reason": null,
+          "last_source_sequence": 201,
+          "record_hash": "ee810fde5cb3b093",
+          "version_number": 2
+        },
+        {
+          "patient_id": "PAT-00001",
+          "full_name": "Aarav Sharma",
+          "date_of_birth": "1985-04-12",
+          "city": "Bengaluru",
+          "registration_date": "2024-01-15",
+          "source_system": "EHR_CORE",
+          "effective_from": "2025-08-15 14:30:00",
+          "effective_to": "9999-12-31 23:59:59",
+          "current_flag": true,
+          "is_deleted": false,
+          "deleted_at": null,
+          "deletion_reason": null,
+          "last_source_sequence": 205,
+          "record_hash": "0d6ddd4446cd8320",
+          "version_number": 3
+        }
+      ],
+      "pat_00001_as_of_2025_06_15": [
+        {
+          "patient_id": "PAT-00001",
+          "city": "Mumbai",
+          "effective_from": "2025-06-01 09:00:00",
+          "effective_to": "2025-08-15 14:30:00",
+          "version_number": 2
+        }
+      ]
+    },
+    "billing_corrections": {
+      "applied": true,
+      "batch_id": "BATCH-MAIN-20261229044941-CORR",
+      "corrections_count": 15,
+      "rejected_corrections": 0,
+      "before_row_count": 6200,
+      "after_row_count": 6200,
+      "no_double_counting_verified": true,
+      "before_gross_revenue": 30999680.13,
+      "after_gross_revenue": 31000230.13,
+      "before_net_revenue": 28398632.27,
+      "after_net_revenue": 28399182.27,
+      "expected_delta_gross": 550.0,
+      "actual_delta_gross": 550.0,
+      "expected_delta_net": 550.0,
+      "actual_delta_net": 550.0,
+      "delta_exact_match": true,
+      "merge_version": 1,
+      "concept_note": "A new transaction introduces a brand-new `bill_id` and adds to revenue. A late-arriving correction reuses an existing `bill_id` and updates it in place via Delta MERGE so only the net delta affects Gold revenue and payment reconciliation."
+    },
+    "quality_gate": {
+      "batch_id": "BATCH-MAIN-20261229044941",
+      "gate_decision": "APPROVED",
+      "publication_approved": true,
+      "failed_critical_checks": [],
+      "reconciliation_passed": true,
+      "reasons": []
+    },
+    "gold": {
+      "layer": "gold",
+      "batch_id": "BATCH-MAIN-20261229044941",
+      "published": true,
+      "published_at": "2026-12-29T04:50:39.057103Z",
+      "tables": {
+        "gold_daily_appointments": {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_daily_appointments",
+          "version": 0,
+          "row_count": 10479,
+          "num_files": 1
+        },
+        "gold_clinic_performance": {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_clinic_performance",
+          "version": 0,
+          "row_count": 12,
+          "num_files": 1
+        },
+        "gold_monthly_revenue": {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_monthly_revenue",
+          "version": 0,
+          "row_count": 142,
+          "num_files": 1
+        },
+        "gold_billing_reconciliation": {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_billing_reconciliation",
+          "version": 0,
+          "row_count": 6200,
+          "num_files": 1
+        },
+        "gold_patient_visit_frequency": {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_patient_visit_frequency",
+          "version": 0,
+          "row_count": 3369,
+          "num_files": 1
+        },
+        "gold_clinic_scorecard": {
+          "table_path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\gold\\gold_clinic_scorecard",
+          "version": 0,
+          "row_count": 12,
+          "num_files": 1
+        }
+      }
+    },
+    "post_gold_reconciliation": true,
+    "sql_serving": {
+      "tables_loaded": {
+        "gold_daily_appointments": 10479,
+        "gold_clinic_performance": 12,
+        "gold_monthly_revenue": 142,
+        "gold_billing_reconciliation": 6200,
+        "gold_patient_visit_frequency": 3369,
+        "gold_clinic_scorecard": 12,
+        "gold_dim_patients_scd2": 3596,
+        "gold_dim_clinics_scd2": 15
+      },
+      "gold_sql_parity_verified": true
+    },
+    "security": {
+      "masking_before_columns": [
+        "patient_id",
+        "full_name",
+        "date_of_birth",
+        "city"
+      ],
+      "masking_after_columns": [
+        "patient_id",
+        "city",
+        "full_name_masked",
+        "birth_year"
+      ],
+      "masked_sample": [
+        {
+          "patient_id": "PAT-00001",
+          "city": "Bengaluru",
+          "full_name_masked": "A***S*** (#ADDF51)",
+          "birth_year": "1985"
+        },
+        {
+          "patient_id": "PAT-00002",
+          "city": "Chennai",
+          "full_name_masked": "D***N*** (#AD7D6B)",
+          "birth_year": "1992"
+        }
+      ],
+      "pii_removed_verified": true,
+      "rbac_checks": [
+        {
+          "role": "INGESTION",
+          "zone": "raw",
+          "request_pii": true,
+          "decision": "ALLOWED",
+          "reason": "Policy matched"
+        },
+        {
+          "role": "INGESTION",
+          "zone": "gold",
+          "request_pii": false,
+          "decision": "DENIED",
+          "reason": "ACCESS DENIED: Role 'INGESTION' is NOT permitted to access zone 'gold'. Allowed zones: ['landing', 'raw', 'synthetic']."
+        },
+        {
+          "role": "TRANSFORMATION",
+          "zone": "silver",
+          "request_pii": true,
+          "decision": "ALLOWED",
+          "reason": "Policy matched"
+        },
+        {
+          "role": "ANALYTICS",
+          "zone": "gold",
+          "request_pii": false,
+          "decision": "ALLOWED",
+          "reason": "Policy matched"
+        },
+        {
+          "role": "ANALYTICS",
+          "zone": "raw",
+          "request_pii": true,
+          "decision": "DENIED",
+          "reason": "ACCESS DENIED: Role 'ANALYTICS' is NOT permitted to access zone 'raw'. Allowed zones: ['gold']."
+        },
+        {
+          "role": "ANALYTICS",
+          "zone": "silver",
+          "request_pii": true,
+          "decision": "DENIED",
+          "reason": "ACCESS DENIED: Role 'ANALYTICS' is NOT permitted to access zone 'silver'. Allowed zones: ['gold']."
+        },
+        {
+          "role": "ANALYTICS",
+          "zone": "gold",
+          "request_pii": true,
+          "decision": "DENIED",
+          "reason": "ACCESS DENIED: Role 'ANALYTICS' is NOT permitted to read unmasked PII (full_name, date_of_birth). Use Gold masked views instead."
+        }
+      ],
+      "disclaimer": "Training project simulation only; not a production HIPAA/DPDP compliance certification."
+    },
+    "freshness": {
+      "checked_at_utc": "2026-12-29T04:50:39.838960+00:00",
+      "sla_hours": 24.0,
+      "tables_checked": 8,
+      "stale_tables": 0,
+      "tables": [
+        {
+          "table_name": "gold_billing_reconciliation",
+          "last_modified_utc": "2026-12-29T04:50:38.907000+00:00",
+          "age_hours": 0.0,
+          "sla_hours": 24.0,
+          "is_stale": false
+        },
+        {
+          "table_name": "gold_clinic_performance",
+          "last_modified_utc": "2026-12-29T04:50:38.756000+00:00",
+          "age_hours": 0.0,
+          "sla_hours": 24.0,
+          "is_stale": false
+        },
+        {
+          "table_name": "gold_clinic_scorecard",
+          "last_modified_utc": "2026-12-29T04:50:39.024000+00:00",
+          "age_hours": 0.0,
+          "sla_hours": 24.0,
+          "is_stale": false
+        },
+        {
+          "table_name": "gold_daily_appointments",
+          "last_modified_utc": "2026-12-29T04:50:38.709000+00:00",
+          "age_hours": 0.0,
+          "sla_hours": 24.0,
+          "is_stale": false
+        },
+        {
+          "table_name": "gold_dim_clinics_scd2",
+          "last_modified_utc": "2026-12-29T04:50:33.001000+00:00",
+          "age_hours": 0.002,
+          "sla_hours": 24.0,
+          "is_stale": false
+        },
+        {
+          "table_name": "gold_dim_patients_scd2",
+          "last_modified_utc": "2026-12-29T04:50:32.931000+00:00",
+          "age_hours": 0.002,
+          "sla_hours": 24.0,
+          "is_stale": false
+        },
+        {
+          "table_name": "gold_monthly_revenue",
+          "last_modified_utc": "2026-12-29T04:50:38.804000+00:00",
+          "age_hours": 0.0,
+          "sla_hours": 24.0,
+          "is_stale": false
+        },
+        {
+          "table_name": "gold_patient_visit_frequency",
+          "last_modified_utc": "2026-12-29T04:50:38.972000+00:00",
+          "age_hours": 0.0,
+          "sla_hours": 24.0,
+          "is_stale": false
+        }
+      ]
+    },
+    "spark_benchmark": {
+      "benchmark": "PySpark Join & Caching Optimization",
+      "fact_rows_appointments": 16512,
+      "dim_rows_clinics": 12,
+      "baseline_shuffle_join_ms": 2237.2,
+      "optimized_broadcast_join_with_cache_fill_ms": 1819.38,
+      "optimized_broadcast_join_warm_cache_ms": 625.09,
+      "speedup_warm_vs_shuffle": 3.58,
+      "output_row_parity": true,
+      "cities_verified": 8,
+      "justification": "The clinics dimension is tiny (12 rows, < 5 KB). Broadcasting it eliminates network/disk shuffle of the 16k+ appointments fact table. Caching benefits repeated multi-KPI Gold aggregations over the same Silver table."
+    }
+  },
+  "completed_at": "2026-12-29T04:50:46.711518Z",
+  "stage_timings": [
+    {
+      "stage": "synthetic_data_generation",
+      "status": "SUCCEEDED",
+      "duration_s": 2.98
+    },
+    {
+      "stage": "metadata_driven_ingestion",
+      "status": "SUCCEEDED",
+      "duration_s": 1.599
+    },
+    {
+      "stage": "incremental_watermark_check",
+      "status": "SUCCEEDED",
+      "duration_s": 0.556
+    },
+    {
+      "stage": "bronze_processing",
+      "status": "SUCCEEDED",
+      "duration_s": 1.517
+    },
+    {
+      "stage": "silver_transformations",
+      "status": "SUCCEEDED",
+      "duration_s": 43.131
+    },
+    {
+      "stage": "schema_enforcement_demo",
+      "status": "SUCCEEDED",
+      "duration_s": 0.156
+    },
+    {
+      "stage": "cdc_and_scd2_processing",
+      "status": "SUCCEEDED",
+      "duration_s": 0.943
+    },
+    {
+      "stage": "billing_corrections",
+      "status": "SUCCEEDED",
+      "duration_s": 0.439
+    },
+    {
+      "stage": "quality_and_reconciliation",
+      "status": "SUCCEEDED",
+      "duration_s": 0.398
+    },
+    {
+      "stage": "gold_publication",
+      "status": "SUCCEEDED",
+      "duration_s": 5.038
+    },
+    {
+      "stage": "sql_serving_load",
+      "status": "SUCCEEDED",
+      "duration_s": 0.488
+    },
+    {
+      "stage": "sql_business_queries",
+      "status": "SUCCEEDED",
+      "duration_s": 0.099
+    },
+    {
+      "stage": "security_validation",
+      "status": "SUCCEEDED",
+      "duration_s": 0.005
+    },
+    {
+      "stage": "freshness_monitoring",
+      "status": "SUCCEEDED",
+      "duration_s": 0.057
+    },
+    {
+      "stage": "spark_optimization_benchmark",
+      "status": "SUCCEEDED",
+      "duration_s": 6.165
+    }
+  ],
+  "status": "SUCCEEDED"
+}

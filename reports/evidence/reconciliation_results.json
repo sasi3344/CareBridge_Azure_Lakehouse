@@ -1,0 +1,89 @@
+{
+  "overall_reconciled": true,
+  "count_reconciliation": [
+    {
+      "dataset_name": "clinics",
+      "source_total_records": 12,
+      "deduped_duplicates": 0,
+      "silver_accepted": 12,
+      "quarantined_rejected": 0,
+      "accounted_total": 12,
+      "count_variance": 0,
+      "silver_table_rows": 12,
+      "balanced": true
+    },
+    {
+      "dataset_name": "patients",
+      "source_total_records": 3568,
+      "deduped_duplicates": 60,
+      "silver_accepted": 3500,
+      "quarantined_rejected": 8,
+      "accounted_total": 3568,
+      "count_variance": 0,
+      "silver_table_rows": 3500,
+      "balanced": true
+    },
+    {
+      "dataset_name": "appointments",
+      "source_total_records": 16842,
+      "deduped_duplicates": 250,
+      "silver_accepted": 16512,
+      "quarantined_rejected": 80,
+      "accounted_total": 16842,
+      "count_variance": 0,
+      "silver_table_rows": 16512,
+      "balanced": true
+    },
+    {
+      "dataset_name": "visits",
+      "source_total_records": 11345,
+      "deduped_duplicates": 120,
+      "silver_accepted": 11200,
+      "quarantined_rejected": 25,
+      "accounted_total": 11345,
+      "count_variance": 0,
+      "silver_table_rows": 11200,
+      "balanced": true
+    },
+    {
+      "dataset_name": "billing",
+      "source_total_records": 6302,
+      "deduped_duplicates": 80,
+      "silver_accepted": 6200,
+      "quarantined_rejected": 22,
+      "accounted_total": 6302,
+      "count_variance": 0,
+      "silver_table_rows": 6200,
+      "balanced": true
+    },
+    {
+      "dataset_name": "payments",
+      "source_total_records": 5868,
+      "deduped_duplicates": 60,
+      "silver_accepted": 5800,
+      "quarantined_rejected": 8,
+      "accounted_total": 5868,
+      "count_variance": 0,
+      "silver_table_rows": 5800,
+      "balanced": true
+    }
+  ],
+  "financial_reconciliation": [
+    {
+      "metric": "silver_billing_totals",
+      "gross_amount": 31000230.13,
+      "discount_amount": 2601047.86,
+      "net_amount": 28399182.27,
+      "expected_net": 28399182.27,
+      "variance": 0.0,
+      "matched": true
+    },
+    {
+      "metric": "silver_vs_gold_net_revenue",
+      "silver_net_revenue": 28399182.27,
+      "gold_net_revenue": 28399182.27,
+      "variance": 0.0,
+      "matched": true
+    }
+  ]
+}

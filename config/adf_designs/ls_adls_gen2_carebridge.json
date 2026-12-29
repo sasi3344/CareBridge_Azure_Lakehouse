@@ -1,0 +1,12 @@
+{
+  "name": "ls_adls_gen2_carebridge",
+  "type": "Microsoft.DataFactory/factories/linkedservices",
+  "properties": {
+    "description": "ADLS Gen2 Linked Service authenticating via System-Assigned Managed Identity (Entra ID). Zero hardcoded account keys.",
+    "type": "AzureBlobFS",
+    "typeProperties": {
+      "url": "https://stcarebridgeprod.dfs.core.windows.net/"
+    },
+    "annotations": ["CareBridge", "ADLSGen2", "ManagedIdentity"]
+  }
+}

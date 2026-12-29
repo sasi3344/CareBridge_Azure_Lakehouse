@@ -1,0 +1,25 @@
+environment: prod
+execution_mode: azure_target_design
+azure:
+  resource_group: rg-carebridge-prod
+  storage_account: stcarebridgeprod
+  container: lakehouse
+  adf_name: adf-carebridge-prod
+  databricks_workspace: dbw-carebridge-prod
+  unity_catalog: carebridge_prod
+  sql_server: sql-carebridge-prod.database.windows.net
+  sql_database: CareBridgeAnalytics
+  key_vault: kv-carebridge-prod
+spark:
+  cluster_policy: job_compute_autoscale
+  min_workers: 2
+  max_workers: 8
+  photon_enabled: true
+  shuffle_partitions: auto
+quality:
+  block_gold_on_critical: true
+  max_rejection_rate_pct: 5.0
+  financial_tolerance: 0.00
+logging:
+  level: WARNING
+  retain_days: 365

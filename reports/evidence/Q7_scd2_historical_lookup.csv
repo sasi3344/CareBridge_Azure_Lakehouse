@@ -1,0 +1,4 @@
+patient_id,full_name_masked,city,source_system,effective_from,effective_to,current_flag,is_deleted,version_number
+PAT-00001,A***S*** (#ADDF51),Mumbai,EHR_CORE,2025-06-01 09:00:00,2025-08-15 14:30:00,0,0,2
+PAT-00002,M***K*** (#27C9D6),Mumbai,EHR_CORE,2025-02-01 00:00:00,9999-12-31 23:59:59,1,0,1
+PAT-00003,A***K*** (#EF05F5),Mumbai,PARTNER_PORTAL,2025-02-16 00:00:00,2025-07-12 02:00:00,0,0,1

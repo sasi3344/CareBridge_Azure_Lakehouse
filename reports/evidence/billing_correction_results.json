@@ -1,0 +1,20 @@
+{
+  "applied": true,
+  "batch_id": "BATCH-MAIN-20261229044941-CORR",
+  "corrections_count": 15,
+  "rejected_corrections": 0,
+  "before_row_count": 6200,
+  "after_row_count": 6200,
+  "no_double_counting_verified": true,
+  "before_gross_revenue": 30999680.13,
+  "after_gross_revenue": 31000230.13,
+  "before_net_revenue": 28398632.27,
+  "after_net_revenue": 28399182.27,
+  "expected_delta_gross": 550.0,
+  "actual_delta_gross": 550.0,
+  "expected_delta_net": 550.0,
+  "actual_delta_net": 550.0,
+  "delta_exact_match": true,
+  "merge_version": 1,
+  "concept_note": "A new transaction introduces a brand-new `bill_id` and adds to revenue. A late-arriving correction reuses an existing `bill_id` and updates it in place via Delta MERGE so only the net delta affects Gold revenue and payment reconciliation."
+}

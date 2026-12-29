@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Environment & Secrets (NEVER commit credentials)
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.pfx
+secrets.json
+
+# Runtime Data & Logs (keep directory structure)
+data/landing/*
+data/raw/*
+data/silver/*
+data/gold/*
+data/quarantine/*
+!data/landing/.gitkeep
+!data/raw/.gitkeep
+!data/silver/.gitkeep
+!data/gold/.gitkeep
+!data/quarantine/.gitkeep
+logs/*.log
+data/state/bench_*
+*.tmp
+*.db
+*.sqlite
+*.sqlite3
+
+# Spark / Java artifacts
+metastore_db/
+derby.log
+spark-warehouse/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+appointment_date,clinic_id,clinic_name,city,booking_channel,total_appointments,completed_count,cancelled_count,no_show_count
+2025-09-29,CLN-001,CareBridge Indiranagar,Bengaluru,PARTNER_REFERRAL,1,1,0,0
+2025-09-29,CLN-001,CareBridge Indiranagar,Bengaluru,PHONE,1,1,0,0
+2025-09-29,CLN-001,CareBridge Indiranagar,Bengaluru,WALK_IN,1,1,0,0
+2025-09-29,CLN-002,CareBridge Koramangala,Bengaluru,PARTNER_REFERRAL,1,1,0,0
+2025-09-29,CLN-002,CareBridge Koramangala,Bengaluru,WEB_PORTAL,1,0,1,0
+2025-09-29,CLN-003,CareBridge Banjara Hills,Hyderabad,MOBILE_APP,2,0,1,0
+2025-09-29,CLN-003,CareBridge Banjara Hills,Hyderabad,PARTNER_REFERRAL,1,1,0,0
+2025-09-29,CLN-003,CareBridge Banjara Hills,Hyderabad,WALK_IN,1,1,0,0
+2025-09-29,CLN-003,CareBridge Banjara Hills,Hyderabad,WEB_PORTAL,1,1,0,0
+2025-09-29,CLN-004,CareBridge Gachibowli,Hyderabad,UNSPECIFIED,1,0,0,0
+2025-09-29,CLN-005,CareBridge Adyar,Chennai,MOBILE_APP,2,0,0,1
+2025-09-29,CLN-005,CareBridge Adyar,Chennai,PARTNER_REFERRAL,1,1,0,0
+2025-09-29,CLN-005,CareBridge Adyar,Chennai,PHONE,1,1,0,0
+2025-09-29,CLN-006,CareBridge Velachery,Chennai,MOBILE_APP,1,1,0,0
+2025-09-29,CLN-006,CareBridge Velachery,Chennai,WALK_IN,1,0,0,1

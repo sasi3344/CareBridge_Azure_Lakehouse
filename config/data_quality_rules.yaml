@@ -1,0 +1,71 @@
+version: "1.0.0"
+publication_gate:
+  block_gold_on_any_critical_failure: true
+  block_gold_on_reconciliation_mismatch: true
+  financial_tolerance_amount: 0.01
+  count_tolerance: 0
+
+status_standardization:
+  appointment_status:
+    completed: [COMPLETED, COMP, DONE, FINISHED, "1", Completed, completed, comp]
+    cancelled: [CANCELLED, CANCELED, CNCL, CANCEL, "2", Cancelled, canceled]
+    no_show: [NO_SHOW, NOSHOW, "NO SHOW", NS, MISSED, "3", No-Show, no_show]
+    scheduled: [SCHEDULED, SCHED, BOOKED, CONFIRMED, PENDING, "0", Scheduled, booked]
+  visit_status:
+    completed: [COMPLETED, DONE, CLOSED, FINISHED, Completed, completed]
+    in_progress: [IN_PROGRESS, OPEN, ACTIVE, ONGOING, "IN PROGRESS"]
+    cancelled: [CANCELLED, CANCELED, VOID, Cancelled]
+  bill_status:
+    issued: [ISSUED, FINAL, BILLED, OPEN, PENDING, Issued]
+    paid: [PAID, SETTLED, CLOSED, Paid]
+    partially_paid: [PARTIALLY_PAID, PARTIAL, "PART PAID", Partially Paid]
+    cancelled: [CANCELLED, CANCELED, VOID, Cancelled]
+    corrected: [CORRECTED, ADJUSTED, REVISED, AMENDED, Corrected]
+  payment_status:
+    success: [SUCCESS, COMPLETED, SETTLED, CAPTURED, PAID, OK, Success]
+    failed: [FAILED, DECLINED, REJECTED, ERROR, Failed]
+    pending: [PENDING, PROCESSING, IN_PROGRESS, Pending]
+    refunded: [REFUNDED, REVERSED, Refunded]
+
+clinic_id_aliases:
+  CLN01: CLN-001
+  CLN001: CLN-001
+  C001: CLN-001
+  CLN02: CLN-002
+  CLN002: CLN-002
+  CLN03: CLN-003
+  CLN003: CLN-003
+
+critical_rules:
+  - rule_id: CRIT_01_NULL_PK
+    severity: CRITICAL
+    description: Primary business key must not be NULL or empty.
+  - rule_id: CRIT_02_DUPLICATE_PK
+    severity: CRITICAL
+    description: No duplicate business keys may remain after Silver deduplication.
+  - rule_id: CRIT_03_INVALID_FINANCIAL
+    severity: CRITICAL
+    description: Gross, discount, net, and payment amounts must be non-negative; net_amount must equal gross_amount - discount_amount within 0.01.
+  - rule_id: CRIT_04_INVALID_TIMESTAMP
+    severity: CRITICAL
+    description: Mandatory event timestamps must parse cleanly and lie within valid date bounds (2015-01-01 to 2027-12-31).
+  - rule_id: CRIT_05_UNKNOWN_CLINIC_ID
+    severity: CRITICAL
+    description: clinic_id must exist in the master clinics reference dimension.
+  - rule_id: CRIT_06_REFERENTIAL_INTEGRITY
+    severity: CRITICAL
+    description: Foreign keys (patient_id, appointment_id, visit_id, bill_id) must reference valid parent records.
+
+warning_rules:
+  - rule_id: WARN_01_LATE_ARRIVING
+    severity: WARNING
+    description: Records updated more than 7 days after the event date are flagged as late-arriving.
+  - rule_id: WARN_02_UNUSUAL_STATUS
+    severity: WARNING
+    description: Raw status values not in the standard alias map are mapped to UNKNOWN and flagged.
+  - rule_id: WARN_03_OPTIONAL_NULL
+    severity: WARNING
+    description: Optional fields (city, booking_channel, payment_reference) containing NULLs are flagged.
+  - rule_id: WARN_04_SOURCE_VARIATION
+    severity: WARNING
+    description: Non-standard timestamp formats or aliased clinic IDs detected and normalized.

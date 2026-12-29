@@ -1,0 +1,66 @@
+{
+  "clinics": {
+    "committed_watermark": null,
+    "previous_committed_watermark": null,
+    "extracted_watermark": null,
+    "status": "COMMITTED",
+    "last_batch_id": "BATCH-MAIN-20261229044941",
+    "updated_at": "2026-12-29T04:49:45.063713Z"
+  },
+  "patients": {
+    "committed_watermark": "2025-12-02 04:00:00",
+    "previous_committed_watermark": "2025-12-02 04:00:00",
+    "extracted_watermark": "2025-12-02 04:00:00",
+    "status": "COMMITTED",
+    "last_batch_id": "BATCH-MAIN-20261229044941-INC-CHECK",
+    "updated_at": "2026-12-29T04:49:46.779909Z"
+  },
+  "appointments": {
+    "committed_watermark": "2025-12-09 23:00:00",
+    "previous_committed_watermark": "2025-12-09 23:00:00",
+    "extracted_watermark": "2025-12-09 23:00:00",
+    "status": "COMMITTED",
+    "last_batch_id": "BATCH-MAIN-20261229044941-INC-CHECK",
+    "updated_at": "2026-12-29T04:49:47.057187Z"
+  },
+  "visits": {
+    "committed_watermark": "2025-12-09 19:47:00",
+    "previous_committed_watermark": null,
+    "extracted_watermark": "2025-12-09 19:47:00",
+    "status": "COMMITTED",
+    "last_batch_id": "BATCH-MAIN-20261229044941",
+    "updated_at": "2026-12-29T04:49:46.056990Z"
+  },
+  "billing": {
+    "committed_watermark": "2025-12-27 13:10:00",
+    "previous_committed_watermark": "2025-12-27 13:10:00",
+    "extracted_watermark": "2025-12-27 13:10:00",
+    "status": "COMMITTED",
+    "last_batch_id": "BATCH-MAIN-20261229044941-INC-CHECK",
+    "updated_at": "2026-12-29T04:49:47.160897Z"
+  },
+  "payments": {
+    "committed_watermark": "2025-12-25 16:00:00",
+    "previous_committed_watermark": null,
+    "extracted_watermark": "2025-12-25 16:00:00",
+    "status": "COMMITTED",
+    "last_batch_id": "BATCH-MAIN-20261229044941",
+    "updated_at": "2026-12-29T04:49:46.456736Z"
+  },
+  "cdc_changes": {
+    "committed_watermark": null,
+    "previous_committed_watermark": null,
+    "extracted_watermark": null,
+    "status": "COMMITTED",
+    "last_batch_id": "BATCH-MAIN-20261229044941",
+    "updated_at": "2026-12-29T04:49:46.572188Z"
+  },
+  "lab_results": {
+    "committed_watermark": "2025-10-15 15:00:00",
+    "previous_committed_watermark": "2025-10-15 15:00:00",
+    "extracted_watermark": "2025-10-15 15:00:00",
+    "status": "COMMITTED",
+    "last_batch_id": "BATCH-EXTA-LABS-045136",
+    "updated_at": "2026-12-29T04:51:36.438431Z"
+  }
+}

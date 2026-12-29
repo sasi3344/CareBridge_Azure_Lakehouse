@@ -1,0 +1,13 @@
+clinic_id,clinic_name,city,total_appointments,completion_rate_pct,total_visits,total_bills,net_revenue,total_collected,collection_rate_pct,unpaid_bills,overpaid_bills
+CLN-002,CareBridge Koramangala,Bengaluru,1401,48.54,957,554,2500486.16,1651987.4,66.07,138,69
+CLN-005,CareBridge Adyar,Chennai,1357,48.78,940,511,2443762.57,1615100.0,66.09,138,62
+CLN-010,CareBridge Sector 62,Noida,1352,45.04,920,519,2430446.7,1489800.17,61.3,144,56
+CLN-004,CareBridge Gachibowli,Hyderabad,1389,47.88,926,505,2385781.92,1530155.93,64.14,134,47
+CLN-008,CareBridge Hinjewadi,Pune,1370,45.69,911,535,2369958.61,1513003.55,63.84,154,49
+CLN-006,CareBridge Velachery,Chennai,1382,49.42,947,498,2369619.42,1660646.45,70.08,118,47
+CLN-007,CareBridge Bandra,Mumbai,1362,47.65,929,538,2362454.9,1527977.36,64.68,154,65
+CLN-011,CareBridge Salt Lake,Kolkata,1403,47.97,955,503,2361105.82,1606878.35,68.06,122,43
+CLN-003,CareBridge Banjara Hills,Hyderabad,1411,47.48,967,520,2334555.71,1483301.98,63.54,143,47
+CLN-012,CareBridge Park Street,Kolkata,1378,50.22,939,512,2326888.27,1517781.11,65.23,136,61
+CLN-001,CareBridge Indiranagar,Bengaluru,1350,50.07,902,498,2284037.42,1552283.3,67.96,122,40
+CLN-009,CareBridge Saket,Delhi,1357,49.89,907,507,2230084.77,1391532.24,62.4,157,50

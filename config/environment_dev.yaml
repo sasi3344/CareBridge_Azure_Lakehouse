@@ -1,0 +1,23 @@
+environment: dev
+execution_mode: local_simulation
+azure:
+  resource_group: rg-carebridge-dev
+  storage_account: stcarebridgedev
+  container: lakehouse-dev
+  adf_name: adf-carebridge-dev
+  databricks_workspace: dbw-carebridge-dev
+  unity_catalog: carebridge_dev
+  sql_server: sql-carebridge-dev.database.windows.net
+  sql_database: CareBridgeAnalyticsDev
+  key_vault: kv-carebridge-dev
+spark:
+  master: "local[2]"
+  shuffle_partitions: 4
+  driver_memory: "2g"
+quality:
+  block_gold_on_critical: true
+  max_rejection_rate_pct: 25.0
+  financial_tolerance: 0.01
+logging:
+  level: DEBUG
+  retain_days: 7

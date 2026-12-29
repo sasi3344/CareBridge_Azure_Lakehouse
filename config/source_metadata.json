@@ -1,0 +1,99 @@
+{
+  "pipeline_name": "pl_carebridge_metadata_driven_ingestion",
+  "version": "1.0.0",
+  "default_retry_count": 3,
+  "default_retry_interval_seconds": 0.25,
+  "sources": [
+    {
+      "source_name": "clinics",
+      "source_path": "data/synthetic/clinics.csv",
+      "source_format": "csv",
+      "target_path": "data/raw/source=clinics",
+      "load_type": "full",
+      "watermark_column": null,
+      "primary_key": ["clinic_id"],
+      "source_system": "MASTER_MDM",
+      "partition_columns": ["region"],
+      "enabled": true,
+      "expected_columns": ["clinic_id", "clinic_name", "city", "region", "active_flag"]
+    },
+    {
+      "source_name": "patients",
+      "source_path": "data/synthetic/patients.csv",
+      "source_format": "csv",
+      "target_path": "data/raw/source=patients",
+      "load_type": "incremental",
+      "watermark_column": "updated_at",
+      "primary_key": ["patient_id"],
+      "source_system": "EHR_CORE",
+      "partition_columns": ["city"],
+      "enabled": true,
+      "expected_columns": ["patient_id", "full_name", "date_of_birth", "city", "registration_date", "source_system", "updated_at"]
+    },
+    {
+      "source_name": "appointments",
+      "source_path": "data/synthetic/appointments.csv",
+      "source_format": "csv",
+      "target_path": "data/raw/source=appointments",
+      "load_type": "incremental",
+      "watermark_column": "updated_at",
+      "primary_key": ["appointment_id"],
+      "source_system": "BOOKING_PORTAL",
+      "partition_columns": ["appointment_month"],
+      "enabled": true,
+      "expected_columns": ["appointment_id", "patient_id", "clinic_id", "appointment_datetime", "appointment_status", "booking_channel", "updated_at"]
+    },
+    {
+      "source_name": "visits",
+      "source_path": "data/synthetic/visits.csv",
+      "source_format": "csv",
+      "target_path": "data/raw/source=visits",
+      "load_type": "incremental",
+      "watermark_column": "visit_datetime",
+      "primary_key": ["visit_id"],
+      "source_system": "CLINIC_OPD",
+      "partition_columns": ["visit_month"],
+      "enabled": true,
+      "expected_columns": ["visit_id", "appointment_id", "patient_id", "clinic_id", "visit_datetime", "visit_type", "visit_status"]
+    },
+    {
+      "source_name": "billing",
+      "source_path": "data/synthetic/billing.csv",
+      "source_format": "csv",
+      "target_path": "data/raw/source=billing",
+      "load_type": "incremental",
+      "watermark_column": "updated_at",
+      "primary_key": ["bill_id"],
+      "source_system": "BILLING_ERP",
+      "partition_columns": ["bill_month"],
+      "enabled": true,
+      "expected_columns": ["bill_id", "visit_id", "bill_date", "gross_amount", "discount_amount", "net_amount", "bill_status", "updated_at"]
+    },
+    {
+      "source_name": "payments",
+      "source_path": "data/synthetic/payments.csv",
+      "source_format": "csv",
+      "target_path": "data/raw/source=payments",
+      "load_type": "incremental",
+      "watermark_column": "payment_datetime",
+      "primary_key": ["payment_id"],
+      "source_system": "PAYMENT_GATEWAY",
+      "partition_columns": ["payment_month"],
+      "enabled": true,
+      "expected_columns": ["payment_id", "bill_id", "payment_datetime", "payment_amount", "payment_status", "payment_reference"]
+    },
+    {
+      "source_name": "cdc_changes",
+      "source_path": "data/synthetic/cdc_changes.json",
+      "source_format": "json",
+      "target_path": "data/raw/source=cdc_changes",
+      "load_type": "full",
+      "watermark_column": "event_timestamp",
+      "primary_key": ["entity", "business_key", "source_sequence"],
+      "source_system": "PARTNER_CDC_FEED",
+      "partition_columns": ["entity"],
+      "enabled": true,
+      "expected_columns": ["entity", "business_key", "operation", "source_sequence", "event_timestamp", "payload"]
+    }
+  ]
+}

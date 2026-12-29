@@ -1,0 +1,16 @@
+revenue_month,clinic_id,clinic_name,city,total_bills,gross_revenue,total_discounts,net_revenue
+2025-12,CLN-003,CareBridge Banjara Hills,Hyderabad,3,19296.54,0.0,19296.54
+2025-12,CLN-002,CareBridge Koramangala,Bengaluru,4,22463.96,3339.79,19124.17
+2025-12,CLN-010,CareBridge Sector 62,Noida,4,21105.92,2442.31,18663.61
+2025-12,CLN-001,CareBridge Indiranagar,Bengaluru,3,17840.03,1725.92,16114.11
+2025-12,CLN-009,CareBridge Saket,Delhi,3,9567.5,120.67,9446.83
+2025-12,CLN-011,CareBridge Salt Lake,Kolkata,1,8520.0,0.0,8520.0
+2025-12,CLN-005,CareBridge Adyar,Chennai,2,8475.93,423.8,8052.13
+2025-12,CLN-012,CareBridge Park Street,Kolkata,1,6749.79,1012.47,5737.32
+2025-12,CLN-008,CareBridge Hinjewadi,Pune,1,5811.16,871.67,4939.49
+2025-12,CLN-006,CareBridge Velachery,Chennai,1,5397.01,539.7,4857.31
+2025-12,CLN-007,CareBridge Bandra,Mumbai,1,5027.95,754.19,4273.76
+2025-12,CLN-004,CareBridge Gachibowli,Hyderabad,2,2351.98,110.56,2241.42
+2025-11,CLN-007,CareBridge Bandra,Mumbai,5,27054.33,2399.88,24654.45
+2025-11,CLN-005,CareBridge Adyar,Chennai,4,22764.37,2658.21,20106.16
+2025-11,CLN-009,CareBridge Saket,Delhi,3,17915.92,317.85,17598.07

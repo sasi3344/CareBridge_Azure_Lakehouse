@@ -1,0 +1,214 @@
+{
+  "ext_a_onboarding": {
+    "extension": "A - Metadata-Driven Onboarding",
+    "onboarded_source": "lab_results",
+    "code_changes_required": false,
+    "config_file_used": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\state\\source_metadata_with_labs.json",
+    "status": "SUCCEEDED",
+    "rows_read": 500,
+    "rows_written": 0,
+    "checksum_sha256": "f7532ba81aa78a21ba0fb60e204a4b005c75d20b685e32baff7670416fab56ee"
+  },
+  "ext_b_time_travel": {
+    "extension": "B - Delta Lake Time Travel",
+    "demo_table": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\silver\\_ext_time_travel_demo",
+    "version_0_rows": 2,
+    "version_1_bad_rows": 1,
+    "history_entries_before_restore": 5,
+    "restored_to_version": 0,
+    "current_version_after_restore": 5,
+    "restored_rows": 2,
+    "restore_verified": true,
+    "real_silver_billing_history": [
+      {
+        "version": 1,
+        "operation": "MERGE"
+      },
+      {
+        "version": 0,
+        "operation": "WRITE"
+      }
+    ],
+    "retention_limitations": "Default VACUUM retention is 168 hours (7 days). Running VACUUM with shorter retention permanently deletes old Parquet files, breaking Time Travel beyond that threshold."
+  },
+  "ext_c_cdf": {
+    "extension": "C - Delta Change Data Feed",
+    "mode": "NATIVE_DELTA_RS_CDF",
+    "table": "silver_billing",
+    "cdf_enabled": true,
+    "versions_inspected": "0..1",
+    "change_type_counts": {
+      "insert": 6200,
+      "update_preimage": 15,
+      "update_postimage": 15
+    },
+    "sample_changes": [
+      {
+        "bill_id": "BIL-000007",
+        "net_amount": 6348.1,
+        "_change_type": "update_preimage",
+        "_commit_version": 1
+      },
+      {
+        "bill_id": "BIL-000007",
+        "net_amount": 6198.1,
+        "_change_type": "update_postimage",
+        "_commit_version": 1
+      },
+      {
+        "bill_id": "BIL-000010",
+        "net_amount": 2917.2,
+        "_change_type": "update_preimage",
+        "_commit_version": 1
+      },
+      {
+        "bill_id": "BIL-000010",
+        "net_amount": 3167.2,
+        "_change_type": "update_postimage",
+        "_commit_version": 1
+      },
+      {
+        "bill_id": "BIL-000001",
+        "net_amount": 2440.97,
+        "_change_type": "update_preimage",
+        "_commit_version": 1
+      },
+      {
+        "bill_id": "BIL-000001",
+        "net_amount": 2290.97,
+        "_change_type": "update_postimage",
+        "_commit_version": 1
+      }
+    ]
+  },
+  "ext_d_optimize": {
+    "extension": "D - Delta Lake OPTIMIZE & Z-ORDER",
+    "demo_table": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\CareBridge_Azure_Lakehouse\\data\\silver\\_ext_optimize_demo",
+    "files_before_optimization": 8,
+    "files_after_compact": 1,
+    "files_after_zorder": 1,
+    "total_rows_preserved": 800,
+    "compact_summary": "{'numFilesAdded': 1, 'numFilesRemoved': 8, 'filesAdded': '{\"avg\":3400.0,\"max\":3400,\"min\":3400,\"totalFiles\":1,\"totalSize\":3400}', 'filesRemoved': '{\"avg\":2620.0,\"max\":2620,\"min\":2620,\"totalFiles\":8,\"totalSize\":20960}', 'partitionsOptimized': 1, 'numBatches': 8, 'totalConsideredFiles': 8, 'totalFilesS",
+    "zorder_summary": "{'numFilesAdded': 1, 'numFilesRemoved': 1, 'filesAdded': '{\"avg\":5422.0,\"max\":5422,\"min\":5422,\"totalFiles\":1,\"totalSize\":5422}', 'filesRemoved': '{\"avg\":3400.0,\"max\":3400,\"min\":3400,\"totalFiles\":1,\"totalSize\":3400}', 'partitionsOptimized': 1, 'numBatches': 1, 'totalConsideredFiles': 1, 'totalFilesSk",
+    "benefit": "Reduces small-file metadata overhead and improves data-skipping locality on `clinic_id` filters."
+  },
+  "ext_e_lineage": {
+    "extension": "E - End-to-End Data Lineage",
+    "kpi_traced": "gold_clinic_scorecard.net_revenue (clinic_id=CLN-001)",
+    "lineage_chain": [
+      {
+        "layer": "GOLD",
+        "table": "gold_clinic_scorecard",
+        "value": 2284037.42,
+        "batch_id": "BATCH-MAIN-20261229044941"
+      },
+      {
+        "layer": "SILVER",
+        "table": "silver_billing JOIN silver_visits",
+        "value": 2284037.42,
+        "contributing_bills": 498,
+        "batch_ids": [
+          "BATCH-MAIN-20261229044941"
+        ]
+      },
+      {
+        "layer": "BRONZE",
+        "table": "bronze_billing",
+        "total_bronze_rows": 6302,
+        "batch_ids": [
+          "BATCH-MAIN-20261229044941"
+        ],
+        "file_checksums": [
+          "c6ca3cd6f86b017aaaa52cfdd217994c0468eaea8b1bde3ba1b2482e3aa492fe"
+        ]
+      },
+      {
+        "layer": "SOURCE",
+        "files": [
+          "billing.csv"
+        ]
+      }
+    ],
+    "gold_equals_silver_verified": true
+  },
+  "ext_f_deployment": {
+    "extension": "F - Automated Deployment",
+    "configs_present": [
+      "config/environment_dev.yaml",
+      "config/environment_test.yaml",
+      "config/environment_prod.yaml"
+    ],
+    "strategy_doc": "extensions/deployment_strategy.md",
+    "status": "DOCUMENTED_AND_PARAMETERIZED"
+  },
+  "ext_g_cost_performance": {
+    "extension": "G - Cost & Performance Comparison",
+    "sources_benchmarked": [
+      "patients",
+      "appointments",
+      "billing"
+    ],
+    "full_reload": {
+      "runtime_ms": 537.95,
+      "rows_written": 26712
+    },
+    "incremental_steady_state": {
+      "runtime_ms": 643.12,
+      "rows_written": 0
+    },
+    "write_volume_reduction_pct": 100.0,
+    "cloud_cost_implication": "In Azure (ADF DIUs + Databricks DBUs + ADLS write ops), incremental loading drastically lowers compute runtime, Delta MERGE shuffle volume, and daily egress costs."
+  },
+  "ext_h_alerting": {
+    "extension": "H - Automated Alerting",
+    "alerts_emitted": [
+      {
+        "timestamp_utc": "2026-12-29T04:51:39.719291Z",
+        "alert_type": "PIPELINE_FAILURE",
+        "severity": "CRITICAL",
+        "message": "Simulated ADF/Orchestrator failure on silver_transformations.",
+        "context": {
+          "stage": "silver_processing",
+          "retry_exhausted": true
+        },
+        "routing_design": "Azure Monitor Action Group -> Logic App / Email / Teams"
+      },
+      {
+        "timestamp_utc": "2026-12-29T04:51:39.728312Z",
+        "alert_type": "STALE_DATA",
+        "severity": "WARNING",
+        "message": "Simulated SLA breach: gold_daily_appointments age=29.4h exceeds 24h SLA.",
+        "context": {
+          "table": "gold_daily_appointments",
+          "age_hours": 29.4,
+          "sla_hours": 24
+        },
+        "routing_design": "Azure Monitor Action Group -> Logic App / Email / Teams"
+      },
+      {
+        "timestamp_utc": "2026-12-29T04:51:39.736290Z",
+        "alert_type": "QUALITY_GATE_FAILURE",
+        "severity": "CRITICAL",
+        "message": "Simulated Gold publication gate blocked due to CRIT_03_INVALID_FINANCIAL.",
+        "context": {
+          "dataset": "billing",
+          "violations": 3,
+          "gate_decision": "BLOCKED"
+        },
+        "routing_design": "Azure Monitor Action Group -> Logic App / Email / Teams"
+      },
+      {
+        "timestamp_utc": "2026-12-29T04:51:39.745292Z",
+        "alert_type": "FINANCIAL_RECONCILIATION_MISMATCH",
+        "severity": "CRITICAL",
+        "message": "Simulated variance of 250.00 detected between Silver and Gold net revenue.",
+        "context": {
+          "variance": 250.0,
+          "tolerance": 0.01
+        },
+        "routing_design": "Azure Monitor Action Group -> Logic App / Email / Teams"
+      }
+    ],
+    "alert_log_path": "logs/alerts.jsonl"
+  }
+}

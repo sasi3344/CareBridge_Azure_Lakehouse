@@ -1,0 +1,81 @@
+{
+  "masking_before_columns": [
+    "patient_id",
+    "full_name",
+    "date_of_birth",
+    "city"
+  ],
+  "masking_after_columns": [
+    "patient_id",
+    "city",
+    "full_name_masked",
+    "birth_year"
+  ],
+  "masked_sample": [
+    {
+      "patient_id": "PAT-00001",
+      "city": "Bengaluru",
+      "full_name_masked": "A***S*** (#ADDF51)",
+      "birth_year": "1985"
+    },
+    {
+      "patient_id": "PAT-00002",
+      "city": "Chennai",
+      "full_name_masked": "D***N*** (#AD7D6B)",
+      "birth_year": "1992"
+    }
+  ],
+  "pii_removed_verified": true,
+  "rbac_checks": [
+    {
+      "role": "INGESTION",
+      "zone": "raw",
+      "request_pii": true,
+      "decision": "ALLOWED",
+      "reason": "Policy matched"
+    },
+    {
+      "role": "INGESTION",
+      "zone": "gold",
+      "request_pii": false,
+      "decision": "DENIED",
+      "reason": "ACCESS DENIED: Role 'INGESTION' is NOT permitted to access zone 'gold'. Allowed zones: ['landing', 'raw', 'synthetic']."
+    },
+    {
+      "role": "TRANSFORMATION",
+      "zone": "silver",
+      "request_pii": true,
+      "decision": "ALLOWED",
+      "reason": "Policy matched"
+    },
+    {
+      "role": "ANALYTICS",
+      "zone": "gold",
+      "request_pii": false,
+      "decision": "ALLOWED",
+      "reason": "Policy matched"
+    },
+    {
+      "role": "ANALYTICS",
+      "zone": "raw",
+      "request_pii": true,
+      "decision": "DENIED",
+      "reason": "ACCESS DENIED: Role 'ANALYTICS' is NOT permitted to access zone 'raw'. Allowed zones: ['gold']."
+    },
+    {
+      "role": "ANALYTICS",
+      "zone": "silver",
+      "request_pii": true,
+      "decision": "DENIED",
+      "reason": "ACCESS DENIED: Role 'ANALYTICS' is NOT permitted to access zone 'silver'. Allowed zones: ['gold']."
+    },
+    {
+      "role": "ANALYTICS",
+      "zone": "gold",
+      "request_pii": true,
+      "decision": "DENIED",
+      "reason": "ACCESS DENIED: Role 'ANALYTICS' is NOT permitted to read unmasked PII (full_name, date_of_birth). Use Gold masked views instead."
+    }
+  ],
+  "disclaimer": "Training project simulation only; not a production HIPAA/DPDP compliance certification."
+}

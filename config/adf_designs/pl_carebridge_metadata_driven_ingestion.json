@@ -1,0 +1,80 @@
+{
+  "name": "pl_carebridge_metadata_driven_ingestion",
+  "type": "Microsoft.DataFactory/factories/pipelines",
+  "properties": {
+    "description": "Reusable metadata-driven ingestion pipeline supporting full and incremental loads, watermark gating, bounded retries, and audit logging.",
+    "parameters": {
+      "p_metadata_path": { "type": "string", "defaultValue": "config/source_metadata.json" },
+      "p_batch_id": { "type": "string", "defaultValue": "" },
+      "p_ingest_date": { "type": "string", "defaultValue": "" },
+      "p_environment": { "type": "string", "defaultValue": "dev" }
+    },
+    "variables": {
+      "v_current_source": { "type": "string" },
+      "v_watermark_before": { "type": "string" },
+      "v_watermark_after": { "type": "string" }
+    },
+    "activities": [
+      {
+        "name": "Lookup_Source_Metadata",
+        "type": "Lookup",
+        "policy": { "timeout": "0.00:05:00", "retry": 2, "retryIntervalInSeconds": 30 },
+        "typeProperties": {
+          "source": { "type": "JsonSource" },
+          "firstRowOnly": false
+        }
+      },
+      {
+        "name": "ForEach_Enabled_Source",
+        "type": "ForEach",
+        "dependsOn": [{ "activity": "Lookup_Source_Metadata", "dependencyConditions": ["Succeeded"] }],
+        "typeProperties": {
+          "items": "@activity('Lookup_Source_Metadata').output.value",
+          "isSequential": false,
+          "batchCount": 4,
+          "activities": [
+            {
+              "name": "If_Incremental_Load",
+              "type": "IfCondition",
+              "typeProperties": {
+                "expression": { "value": "@equals(item().load_type, 'incremental')", "type": "Expression" },
+                "ifTrueActivities": [
+                  { "name": "Lookup_Last_Committed_Watermark", "type": "Lookup" },
+                  {
+                    "name": "Copy_Incremental_To_Bronze",
+                    "type": "Copy",
+                    "dependsOn": [{ "activity": "Lookup_Last_Committed_Watermark", "dependencyConditions": ["Succeeded"] }],
+                    "policy": { "timeout": "0.01:00:00", "retry": 3, "retryIntervalInSeconds": 30 },
+                    "typeProperties": {
+                      "sink": {
+                        "folderPath": "@concat(item().target_path, '/ingest_date=', pipeline().parameters.p_ingest_date, '/batch_id=', pipeline().parameters.p_batch_id)"
+                      }
+                    }
+                  }
+                ],
+                "ifFalseActivities": [
+                  {
+                    "name": "Copy_Full_To_Bronze",
+                    "type": "Copy",
+                    "policy": { "timeout": "0.01:00:00", "retry": 3, "retryIntervalInSeconds": 30 }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Log_Ingestion_Success_And_Commit_Watermark",
+              "type": "WebActivity",
+              "dependsOn": [{ "activity": "If_Incremental_Load", "dependencyConditions": ["Succeeded"] }]
+            },
+            {
+              "name": "Log_Ingestion_Failure_Hold_Watermark",
+              "type": "WebActivity",
+              "dependsOn": [{ "activity": "If_Incremental_Load", "dependencyConditions": ["Failed"] }]
+            }
+          ]
+        }
+      }
+    ],
+    "annotations": ["CareBridge", "MetadataDriven", "Incremental", "Bronze"]
+  }
+}

@@ -1,5 +1,6 @@
 # CareBridge Azure Lakehouse – Final Execution Report
 
+- **Team Members:** Inja Lakshmi Sasidhar Reddy, Yekkaluri Anirudh, A.javeed Basha, Tejaswanth
 - **Batch ID:** `BATCH-MAIN-20261229044941`
 - **Execution Mode:** `local_simulation` (Azure CLI / subscription unavailable; real PySpark 4.2.0 + real Delta Lake 1.6.6 + SQLite 3 serving DB)
 - **Master Pipeline Status:** **SUCCEEDED**

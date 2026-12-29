@@ -2,6 +2,12 @@
 
 A complete, executable, tested end-to-end data engineering solution built for the **Day 08 Azure Data Engineering Hackathon**.
 
+## Team Members
+- Inja Lakshmi Sasidhar Reddy
+- Yekkaluri Anirudh
+- A.javeed Basha
+- Tejaswanth
+
 > [!IMPORTANT]
 > **Synthetic Data & Deployment Transparency:** All datasets are 100% synthetic (deterministic seed `20260808`). No real patient information or credentials exist anywhere in this repository. Because Azure CLI (`az`) / subscription access is not available in this local environment, **zero Azure cloud resources are claimed as deployed** — see [Deployed vs. Simulated Matrix](reports/architecture_documentation.md#1-deployed-vs-locally-simulated-components). This is a training hackathon project, **not** a production healthcare compliance certification.
 

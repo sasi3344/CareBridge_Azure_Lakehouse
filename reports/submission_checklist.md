@@ -1,5 +1,7 @@
 # CareBridge Hackathon Submission Checklist
 
+- **Team Members:** Inja Lakshmi Sasidhar Reddy, Yekkaluri Anirudh, A.javeed Basha, Tejaswanth
+
 | Requirement | Status | Evidence / File |
 |---|---|---|
 | 7 synthetic datasets generated at target scale (15k+ appts, 10k+ visits, 5k+ billing/payments) | [x] DONE | `reports/evidence/data_profiling_report.md` |

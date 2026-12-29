@@ -1,5 +1,7 @@
 # CareBridge Failure-Injection & Recovery Drill Report
 
+- **Team Members:** Inja Lakshmi Sasidhar Reddy, Yekkaluri Anirudh, A.javeed Basha, Tejaswanth
+
 All **6 mandatory scenarios** executed inside isolated sandboxes with full assertions and live evidence in [`reports/evidence/failure_drills_results.json`](evidence/failure_drills_results.json).
 
 | # | Scenario | Failure Injected | Recovery / Guard Mechanism | Key Verified Outcome | Status |

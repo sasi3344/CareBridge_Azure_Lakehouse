@@ -1,5 +1,7 @@
 # CareBridge Enterprise Azure Lakehouse – Architecture Documentation
 
+- **Team Members:** Inja Lakshmi Sasidhar Reddy, Yekkaluri Anirudh, A.javeed Basha, Tejaswanth
+
 ## 1. Deployed vs. Locally Simulated Components
 
 | Layer | Target Azure Service | Execution Status | Local Equivalent / Artifact |

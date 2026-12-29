@@ -1,5 +1,6 @@
 # CareBridge Data Quality Report
 
+- **Team Members:** Inja Lakshmi Sasidhar Reddy, Yekkaluri Anirudh, A.javeed Basha, Tejaswanth
 - **Batch ID:** `BATCH-MAIN-20261229044941`
 - **Publication Gate Decision:** **APPROVED** (all critical Silver invariants passed + reconciliation balanced)
 
